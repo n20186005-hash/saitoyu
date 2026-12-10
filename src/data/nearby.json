@@ -15,7 +15,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%AB%8F%E6%96%B9%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-4-8",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%AB%8F%E6%96%B9%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-4-8&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%AB%8F%E6%96%B9%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-4-8&travelmode=walking",
+    "history": "諏訪台に鎮座し、日暮里と谷中の鎮守として親しまれてきました。江戸期の名所案内にも登場する高台です。",
+    "features": "社殿の正面に立つ前に、鳥居から拝殿までの高低差と境内を囲む木立を見比べます。",
+    "route": [
+      "西日暮里駅から諏訪台側へ上る",
+      "鳥居をくぐり拝殿で参拝する",
+      "地蔵坂へ出て台地の縁を歩く"
+    ],
+    "photoTip": "鳥居の脇で石段と木立を一枚に。参道中央を空けます。"
   },
   {
     "slug": "shimogoinden-bridge",
@@ -33,7 +41,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%BE%A1%E9%9A%A0%E6%AE%BF%E6%A9%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C2-58",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8B%E5%BE%A1%E9%9A%A0%E6%AE%BF%E6%A9%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C2-58&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8B%E5%BE%A1%E9%9A%A0%E6%AE%BF%E6%A9%8B+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C2-58&travelmode=walking",
+    "history": "日暮里駅で線路に分かれた東西を結ぶ跨線橋です。橋上の張り出しには「トレインミュージアム」の呼び名があります。",
+    "features": "複数の線路が並ぶので、同じ位置でも山手線と新幹線では列車の進入方向と背景が変わります。",
+    "route": [
+      "日暮里駅北改札を出る",
+      "橋上の張り出しから列車を見る",
+      "西口側の御殿坂へ抜ける"
+    ],
+    "photoTip": "張り出しの手すり内側から線路の奥行きを取ります。柵の外に機材を出さないでください。"
   },
   {
     "slug": "nippori-fabric-town",
@@ -51,7 +67,15 @@
     "closure": "",
     "official": "https://nippori-senigai.com/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9A%AE%E9%87%8C%E7%B9%8A%E7%B6%AD%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E6%9D%B1%E6%97%A5%E6%9A%AE%E9%87%8C+%E6%97%A5%E6%9A%AE%E9%87%8C%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A5%E6%9A%AE%E9%87%8C%E7%B9%8A%E7%B6%AD%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E6%9D%B1%E6%97%A5%E6%9A%AE%E9%87%8C+%E6%97%A5%E6%9A%AE%E9%87%8C%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A5%E6%9A%AE%E9%87%8C%E7%B9%8A%E7%B6%AD%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E6%9D%B1%E6%97%A5%E6%9A%AE%E9%87%8C+%E6%97%A5%E6%9A%AE%E9%87%8C%E4%B8%AD%E5%A4%AE%E9%80%9A%E3%82%8A&travelmode=walking",
+    "history": "日暮里中央通りに繊維の専門店が集まり、生地に加えて服飾資材を扱う通りになりました。",
+    "features": "反物を置く店先だけでなく、ボタン、リボン、革などの専門店の看板を見比べると買い物の順番が決まります。",
+    "route": [
+      "日暮里駅南口から繊維街の入口へ",
+      "生地を選んで必要な長さを伝える",
+      "資材店に寄って糸や付属品をそろえる"
+    ],
+    "photoTip": "入口表示と中央通りの店並びを歩道から。売り場や商品は撮影の可否を店に聞きます。"
   },
   {
     "slug": "yanaka-ginza",
@@ -69,7 +93,15 @@
     "closure": "",
     "official": "https://www.yanakaginza.com/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%B0%B7%E4%B8%AD%E9%8A%80%E5%BA%A7%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD3-13-1",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%B0%B7%E4%B8%AD%E9%8A%80%E5%BA%A7%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD3-13-1&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%B0%B7%E4%B8%AD%E9%8A%80%E5%BA%A7%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD3-13-1&travelmode=walking",
+    "history": "戦後に商店が集まって発展し、現在も住宅地の買い物を支える商店街です。",
+    "features": "短い通りに総菜、甘味、生活用品の個人店が続きます。各店の間口と看板に目を向けると、路地の幅に合わせた商いが見えます。",
+    "route": [
+      "日暮里駅西口から御殿坂へ",
+      "夕やけだんだんを下り店先を巡る",
+      "千駄木側の出口へ進む"
+    ],
+    "photoTip": "階段の上では通りの軸を、下では看板の重なりを撮れます。店の列を横切らない位置へ。"
   },
   {
     "slug": "asakura-museum",
@@ -86,8 +118,24 @@
     "hours": "9:30～16:30 (入館は16:00まで)",
     "closure": "月・木曜日（祝休日と重なる場合は翌平日） 年末年始",
     "official": "https://www.taitogeibun.net/asakura/",
-    "map": "https://maps.app.goo.gl/m7724FWgBTP3LYYh9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%9D%E5%80%89%E5%BD%AB%E5%A1%91%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-18-10&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9C%9D%E5%80%89%E5%BD%AB%E5%A1%91%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-18-10",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%9D%E5%80%89%E5%BD%AB%E5%A1%91%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-18-10&travelmode=walking",
+    "history": "彫刻家・朝倉文夫の住居兼アトリエを公開しています。制作の場は弟子を迎える彫塑塾にも使われました。",
+    "features": "鉄筋コンクリートのアトリエと木造の住居は光の入り方が異なります。中庭の池を挟んで見ると二つの建物のつながりが分かります。",
+    "route": [
+      "日暮里駅西口から住宅地の入口へ",
+      "アトリエで彫刻と天井の高さを見る",
+      "住居側から中庭を見て順路を進む"
+    ],
+    "photoTip": "建物を写すなら通りの入口付近。館内と屋上は当日の撮影・立入表示に従います。",
+    "mapReference": "https://maps.app.goo.gl/m7724FWgBTP3LYYh9",
+    "gallery": [
+      {
+        "image": "/images/nearby/asakura-museum-detail.webp",
+        "alt": "朝倉彫塑館　中庭",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1040"
+      }
+    ]
   },
   {
     "slug": "yanaka-cemetery",
@@ -105,7 +153,15 @@
     "closure": "管理所の休日 年末年始（12月29日～1月3日）",
     "official": "https://www.tokyo-park.or.jp/reien/yanaka/index.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%B0%B7%E4%B8%AD%E9%9C%8A%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-5-24",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%B0%B7%E4%B8%AD%E9%9C%8A%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-5-24&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%B0%B7%E4%B8%AD%E9%9C%8A%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-5-24&travelmode=walking",
+    "history": "1874年に天王寺の寺域の一部を引き継いだ公共墓地として開設され、後に谷中霊園と改称しました。",
+    "features": "さくら通りを軸に歩くと、寺院墓地が隣り合う谷中の区画と、並木に沿った通路の広さが分かります。",
+    "route": [
+      "日暮里駅南改札の西側へ",
+      "さくら通りの案内を確認する",
+      "主通路で上野桜木方面へ抜ける"
+    ],
+    "photoTip": "主通路の並木を撮るなら道路脇から。墓石や墓参者へカメラを向けないでください。"
   },
   {
     "slug": "tennoji-temple",
@@ -123,7 +179,22 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E7%8E%8B%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-14-8",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%A9%E7%8E%8B%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-14-8&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%A9%E7%8E%8B%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD7-14-8&travelmode=walking",
+    "history": "創建は鎌倉時代と伝わり、谷中七福神の毘沙門天で知られます。江戸期には富くじも行われました。",
+    "features": "屋外の銅造釈迦如来坐像と背景の植栽を見てから、谷中霊園に隣接する門の位置を確かめます。",
+    "route": [
+      "日暮里駅から霊園側へ",
+      "山門を通り大仏と参拝の案内を見る",
+      "霊園の主通路へ戻る"
+    ],
+    "photoTip": "参拝の妨げにならない庭の通路から仏像と植栽を合わせます。",
+    "gallery": [
+      {
+        "image": "/images/nearby/tennoji-temple-detail.webp",
+        "alt": "天王寺_桜",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1074"
+      }
+    ]
   },
   {
     "slug": "jomyo-in",
@@ -141,7 +212,22 @@
     "closure": "",
     "official": "https://uenosakura-joen.jp/jyomyoin/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%B5%84%E5%90%8D%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-6-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B5%84%E5%90%8D%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-6-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B5%84%E5%90%8D%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-6-4&travelmode=walking",
+    "history": "上野寛永寺の子院の一つとして開かれ、地蔵像を建立する信仰が受け継がれてきました。",
+    "features": "石地蔵の列は遠目の反復と、一体ずつの彫りの違いの両方に注目すると見ごたえがあります。",
+    "route": [
+      "上野桜木から山門を探す",
+      "通路から地蔵の並びをたどる",
+      "供養の場を避けて門へ戻る"
+    ],
+    "photoTip": "通路の端から列の奥行きを取ります。供花や祈る人を主題にしません。",
+    "gallery": [
+      {
+        "image": "/images/nearby/jomyo-in-detail.webp",
+        "alt": "八万四千体地蔵尊",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1075"
+      }
+    ]
   },
   {
     "slug": "kannonji-temple",
@@ -159,7 +245,15 @@
     "closure": "無し",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%A6%B3%E9%9F%B3%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-8-28",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%A6%B3%E9%9F%B3%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-8-28&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%A6%B3%E9%9F%B3%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-8-28&travelmode=walking",
+    "history": "谷中の観音寺には、瓦を層に挟み込んだ築地塀が残り、寺町の街路の姿を伝えます。",
+    "features": "正面より斜めから見ると瓦の小口と土の層が読み取れます。門と塀の高さの違いにも注目します。",
+    "route": [
+      "谷中の路地から塀の端へ",
+      "道に沿って瓦の層を見る",
+      "山門を確かめて三崎坂へ向かう"
+    ],
+    "photoTip": "塀を斜めから短く撮ると層と奥行きが出ます。車の通り道を空けます。"
   },
   {
     "slug": "zensho-an",
@@ -177,7 +271,15 @@
     "closure": "",
     "official": "https://zenshoan.com/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%85%A8%E7%94%9F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-4-7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%A8%E7%94%9F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-4-7&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%A8%E7%94%9F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-4-7&travelmode=walking",
+    "history": "山岡鉄舟のゆかりの寺で、落語家・三遊亭圓朝の墓と圓朝が集めた幽霊画で知られます。",
+    "features": "三崎坂に面する門と参道を見ます。幽霊画の公開は通常の参拝とは別に日程を取ります。",
+    "route": [
+      "三崎坂から山門へ",
+      "参拝案内を読み本堂側へ",
+      "展示の予定がある日は別途時間を取る"
+    ],
+    "photoTip": "坂側から門の外観を。墓参の区域ではカメラをしまいます。"
   },
   {
     "slug": "daimyo-clock-museum",
@@ -195,7 +297,15 @@
     "closure": "月曜日、夏季、12月25日～1月14日",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%90%8D%E6%99%82%E8%A8%88%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD2-1-27",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%A7%E5%90%8D%E6%99%82%E8%A8%88%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD2-1-27&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%A7%E5%90%8D%E6%99%82%E8%A8%88%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD2-1-27&travelmode=walking",
+    "history": "陶芸家・上口愚朗の和時計コレクションを基に開設され、江戸期の時刻の測り方を伝えます。",
+    "features": "昼夜をそれぞれ六等分する不定時法に合わせた目盛りと、時計を納める箱の形を見比べます。",
+    "route": [
+      "根津側から谷中の坂へ",
+      "開館案内を確認して入館する",
+      "文字盤と機構を見比べて路地へ戻る"
+    ],
+    "photoTip": "展示室の撮影表示を先に確認。外観は坂の通行を妨げない位置で撮れます。"
   },
   {
     "slug": "choanji-temple",
@@ -213,7 +323,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%AE%89%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-2-22",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%95%B7%E5%AE%89%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-2-22&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%95%B7%E5%AE%89%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-2-22&travelmode=walking",
+    "history": "谷中七福神の寿老人を祀る寺です。七福神巡りでは寺町の各寺を歩いてつなぎます。",
+    "features": "寿老人の案内と、門を入ってから本堂までの短い参道のまとまりが見どころです。",
+    "route": [
+      "谷中の通りから山門へ",
+      "寿老人の案内を読む",
+      "次の参拝先に向けて通りへ戻る"
+    ],
+    "photoTip": "寺名の表示と山門を道路側から。授与や墓参の動線を確保します。"
   },
   {
     "slug": "gokokuin-temple",
@@ -231,7 +349,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%AD%B7%E5%9B%BD%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9210-18",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%AD%B7%E5%9B%BD%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9210-18&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%AD%B7%E5%9B%BD%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9210-18&travelmode=walking",
+    "history": "上野公園の北側にあり、谷中七福神の大黒天を祀る寺として参拝が続いています。",
+    "features": "美術館の広い通りから門前の小さな空間へ変わる、上野らしい公園と寺の距離を感じられます。",
+    "route": [
+      "上野公園北側から門へ",
+      "本堂と大黒天の案内を訪ねる",
+      "上野桜木側へ足を延ばす"
+    ],
+    "photoTip": "門の前から寺名と木立を合わせます。法要中はカメラを控えます。"
   },
   {
     "slug": "former-yoshidaya",
@@ -249,7 +375,15 @@
     "closure": "月曜日（祝日と重なる場合は翌平日）、12月29日〜1月3日",
     "official": "https://www.taitogeibun.net/shitamachi/shitamachi_annex/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%90%89%E7%94%B0%E5%B1%8B%E9%85%92%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-10-6",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%90%89%E7%94%B0%E5%B1%8B%E9%85%92%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-10-6&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%90%89%E7%94%B0%E5%B1%8B%E9%85%92%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A82-10-6&travelmode=walking",
+    "history": "谷中にあった酒屋を上野桜木へ移築し、下町の商家を紹介する付設展示場として公開しています。",
+    "features": "道に面する店先、土間、帳場の位置を順に見ると、売り場と奥の生活空間の距離が分かります。",
+    "route": [
+      "上野桜木で木造の店先を探す",
+      "土間に入り帳場を観察する",
+      "通りへ戻って軒と間口を振り返る"
+    ],
+    "photoTip": "道路側から軒と戸口を入れた正面写真。屋内は展示の案内を優先します。"
   },
   {
     "slug": "okakura-tenshin-park",
@@ -267,7 +401,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-7-10",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-7-10&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B2%A1%E5%80%89%E5%A4%A9%E5%BF%83%E8%A8%98%E5%BF%B5%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E8%B0%B7%E4%B8%AD5-7-10&travelmode=walking",
+    "history": "岡倉天心の旧宅と日本美術院ゆかりの場所に設けられた区立公園です。",
+    "features": "六角形の堂を手がかりに、住宅地の小さな園内に残る記念のしつらえを見ます。",
+    "route": [
+      "谷中銀座から路地へ入る",
+      "六角形の堂と園内の案内を見る",
+      "路地から上野桜木へ歩く"
+    ],
+    "photoTip": "園路の端から六角形と木立を合わせると、公園の小さなスケールが伝わります。"
   },
   {
     "slug": "shushoin-temple",
@@ -285,7 +427,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E4%BF%AE%E6%80%A7%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-7-12",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%BF%AE%E6%80%A7%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-7-12&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%BF%AE%E6%80%A7%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-7-12&travelmode=walking",
+    "history": "谷中七福神の布袋尊を祀る日暮里の寺で、近くの青雲寺とともに巡られます。",
+    "features": "門前の布袋尊にまつわる案内を読み、寺が並ぶ西日暮里の通りとの距離を確かめます。",
+    "route": [
+      "西日暮里側から門へ",
+      "布袋尊の案内に沿って参拝する",
+      "青雲寺へ回る"
+    ],
+    "photoTip": "路地側から寺名と門の取り合わせを。参拝の列と住民の通行を優先します。"
   },
   {
     "slug": "onoterusaki-shrine",
@@ -302,8 +452,17 @@
     "hours": "授与時間 9:00～16:00",
     "closure": "",
     "official": "https://onoteru.or.jp/",
-    "map": "https://maps.app.goo.gl/p1vXoTPNbd99fPku8",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B0%8F%E9%87%8E%E7%85%A7%E5%B4%8E%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B72-13-14&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E9%87%8E%E7%85%A7%E5%B4%8E%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B72-13-14",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B0%8F%E9%87%8E%E7%85%A7%E5%B4%8E%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B72-13-14&travelmode=walking",
+    "history": "小野篁を祀り、境内の富士塚は江戸の富士信仰を伝えています。",
+    "features": "拝殿と富士塚を分けて見学します。富士塚は石の重なりを外から見ても形が分かります。",
+    "route": [
+      "入谷駅側から鳥居を探す",
+      "拝殿へ参拝する",
+      "富士塚を外側から観察する"
+    ],
+    "photoTip": "拝殿は参道の脇から、塚は柵の外から撮ります。",
+    "mapReference": "https://maps.app.goo.gl/p1vXoTPNbd99fPku8"
   },
   {
     "slug": "iriya-kishimojin",
@@ -321,7 +480,15 @@
     "closure": "",
     "official": "https://www.asagao-maturi.com/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%85%A5%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B71-12-16",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%A5%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B71-12-16&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%A5%E8%B0%B7%E9%AC%BC%E5%AD%90%E6%AF%8D%E7%A5%9E+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8B%E8%B0%B71-12-16&travelmode=walking",
+    "history": "真源寺の鬼子母神堂で、夏の入谷朝顔市が開かれる地域の信仰の中心です。",
+    "features": "朝顔市の日は周辺道路まで会場になります。普段は門と堂が生活道路に近いことがよく分かります。",
+    "route": [
+      "入谷駅から真源寺の門へ",
+      "鬼子母神堂で参拝する",
+      "朝顔市の日は会場の進行方向に沿って歩く"
+    ],
+    "photoTip": "外から門と堂を合わせます。祭りでは立ち止まらず列の切れ目を使います。"
   },
   {
     "slug": "shikian",
@@ -339,7 +506,22 @@
     "closure": "月・火・木・金曜 8月夏季休庵期間・12～1月冬季休庵期間あり",
     "official": "https://shikian.or.jp/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%AD%90%E8%A6%8F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-5-11",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AD%90%E8%A6%8F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-5-11&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AD%90%E8%A6%8F%E5%BA%B5+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-5-11&travelmode=walking",
+    "history": "正岡子規が根岸で暮らした住まいを、保存会が公開しています。生活と句作の距離を感じられる場所です。",
+    "features": "室内の机と庭の草木を順に眺めると、座敷から観察できる範囲がよく分かります。",
+    "route": [
+      "鶯谷駅から根岸の路地へ",
+      "受付から座敷と庭を巡る",
+      "向かい側の書道博物館へ"
+    ],
+    "photoTip": "室内から庭の構図が見どころです。撮影は公開日の案内で許可範囲を確認します。",
+    "gallery": [
+      {
+        "image": "/images/nearby/shikian-detail.webp",
+        "alt": "子規庵の外観",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1062"
+      }
+    ]
   },
   {
     "slug": "ichiyo-memorial-museum",
@@ -357,7 +539,22 @@
     "closure": "月曜日（祝日の場合は翌平日）、年末年始および特別整理期間中",
     "official": "https://www.taitogeibun.net/ichiyo/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%91%89%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-18-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%80%E8%91%89%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-18-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%80%E8%91%89%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-18-4&travelmode=walking",
+    "history": "樋口一葉が暮らした竜泉の近くに設けられ、作品と明治の下町生活を伝えています。",
+    "features": "筆跡と作品の背景資料を順に読むと、『たけくらべ』の町の距離感を想像しやすくなります。",
+    "route": [
+      "三ノ輪駅から竜泉へ",
+      "展示で原稿と周辺の資料を見る",
+      "館外へ出て竜泉の街路を歩く"
+    ],
+    "photoTip": "外観は入口の斜めから。資料や原稿は展示室の撮影表示を確認します。",
+    "gallery": [
+      {
+        "image": "/images/nearby/ichiyo-memorial-museum-detail.webp",
+        "alt": "一葉記念館　内観",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1060"
+      }
+    ]
   },
   {
     "slug": "tobifudoson",
@@ -375,7 +572,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E4%B8%8D%E5%8B%95%E5%B0%8A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-11-11",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%A3%9B%E4%B8%8D%E5%8B%95%E5%B0%8A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-11-11&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%A3%9B%E4%B8%8D%E5%8B%95%E5%B0%8A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E7%AB%9C%E6%B3%893-11-11&travelmode=walking",
+    "history": "正宝院の不動尊で、飛不動の名で旅の安全を願う参拝者に知られます。",
+    "features": "住宅街に面した門と堂の間は短く、参拝札や寺の案内から旅の信仰との関わりが読み取れます。",
+    "route": [
+      "三ノ輪駅から竜泉の通りへ",
+      "門から堂へ進み参拝する",
+      "一葉記念館側へ歩く"
+    ],
+    "photoTip": "通り側から正面の門を撮ります。堂前では参拝者の順番を優先します。"
   },
   {
     "slug": "calligraphy-museum",
@@ -393,7 +598,22 @@
     "closure": "月曜日（祝日の場合は翌平日）、年末年始および特別整理期間中",
     "official": "https://www.taitogeibun.net/shodou/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9B%B8%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-10-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9B%B8%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-10-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9B%B8%E9%81%93%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B82-10-4&travelmode=walking",
+    "history": "画家で書家でもあった中村不折の収集を基に、文字と書の資料を公開する博物館です。",
+    "features": "紙の書、石に刻んだ文字、金属器の銘文を比べると、素材ごとの線の見え方が異なります。",
+    "route": [
+      "鶯谷駅から根岸二丁目へ",
+      "展示のテーマを入口で確認する",
+      "紙と石の資料を見比べてから子規庵側へ"
+    ],
+    "photoTip": "外観なら道路側から入口と建物全体を。展示品は当日の撮影表示に従います。",
+    "gallery": [
+      {
+        "image": "/images/nearby/calligraphy-museum-detail.webp",
+        "alt": "第１展示フロア_書道博物館",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1061"
+      }
+    ]
   },
   {
     "slug": "moto-mishima-shrine",
@@ -411,7 +631,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B81-7-11",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%83%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B81-7-11&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%83%E4%B8%89%E5%B3%B6%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%A0%B9%E5%B2%B81-7-11&travelmode=walking",
+    "history": "鶯谷駅近くで参拝されてきた神社です。駅前の街区の中に石段を上る入口があります。",
+    "features": "鳥居から拝殿までの短い高低差が特徴です。駅前を見下ろす側と境内側で周囲の音も変わります。",
+    "route": [
+      "鶯谷駅から鳥居を目印にする",
+      "石段を上り拝殿で参拝する",
+      "同じ石段で駅前へ戻る"
+    ],
+    "photoTip": "鳥居と段差を下から一枚に。階段途中で止まらず平らな場所から撮ります。"
   },
   {
     "slug": "kyu-iwasaki-gardens",
@@ -428,8 +656,24 @@
     "hours": "9:00～17:00（入館は16:30まで）",
     "closure": "年末・年始（12月29日～翌年1月1日まで）",
     "official": "https://www.tokyo-park.or.jp/park/kyu-iwasaki-tei/",
-    "map": "https://maps.app.goo.gl/Yu2bJduRUH5yap1v6",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%B2%A9%E5%B4%8E%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-3-45&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%B2%A9%E5%B4%8E%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-3-45",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%B2%A9%E5%B4%8E%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-3-45&travelmode=walking",
+    "history": "岩崎家の旧邸宅で、ジョサイア・コンドル設計の洋館と和館を併せて見学できます。",
+    "features": "同じ邸宅でも洋館のベランダと和館の座敷では、庭に向く開口部と使われる素材が違います。",
+    "route": [
+      "湯島側から庭園入口へ",
+      "洋館を巡りベランダ側を見る",
+      "和館と芝庭を見て入口へ戻る"
+    ],
+    "photoTip": "芝庭側から洋館とベランダを合わせると間口の広さが伝わります。",
+    "mapReference": "https://maps.app.goo.gl/Yu2bJduRUH5yap1v6",
+    "gallery": [
+      {
+        "image": "/images/nearby/kyu-iwasaki-gardens-detail.webp",
+        "alt": "旧岩崎邸庭園 洋館室内",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1031"
+      }
+    ]
   },
   {
     "slug": "science-museum",
@@ -446,8 +690,24 @@
     "hours": "9:00～17:00（入館は16:30まで）",
     "closure": "毎週月曜日（月曜日が祝日の場合は火曜日）、年末年始（12月28日～1月1日）",
     "official": "https://www.kahaku.go.jp/",
-    "map": "https://maps.app.goo.gl/StXebyr2x63ruyEY8",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-20&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-20",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-20&travelmode=walking",
+    "history": "上野の本館は日本館と地球館からなり、列島と地球の自然史・科学技術を扱います。",
+    "features": "日本館では建物の吹抜けにも注目。地球館では骨格標本を足元から頭部まで視線でたどります。",
+    "route": [
+      "上野駅公園改札から博物館へ",
+      "目的の館を先に回る",
+      "もう一方の館はテーマを絞って見る"
+    ],
+    "photoTip": "外観は上野公園側の広い場所から。標本や人物の撮影条件は展示別の表示を確認します。",
+    "mapReference": "https://maps.app.goo.gl/StXebyr2x63ruyEY8",
+    "gallery": [
+      {
+        "image": "/images/nearby/science-museum-detail.webp",
+        "alt": "日本館 フタバスズキリュウ",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1021"
+      }
+    ]
   },
   {
     "slug": "kaneiji-temple",
@@ -464,8 +724,17 @@
     "hours": "開閉門時間 9:00～17:00",
     "closure": "",
     "official": "https://kaneiji.jp/#gsc.tab=0",
-    "map": "https://maps.app.goo.gl/3oiy6Jux3RVQYcQo6",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AF%9B%E6%B0%B8%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A81-14-11&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E5%AF%9B%E6%B0%B8%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A81-14-11",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AF%9B%E6%B0%B8%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E6%A1%9C%E6%9C%A81-14-11&travelmode=walking",
+    "history": "江戸幕府と徳川家ゆかりの寺で、上野公園一帯にかつての寺域の痕跡が残ります。",
+    "features": "上野桜木にある根本中堂を訪ね、中心の堂と公園に点在する寺ゆかりの施設の位置を見比べます。",
+    "route": [
+      "鶯谷または上野桜木側から根本中堂へ",
+      "参拝所と公開の掲示を見る",
+      "黒田記念館側へ歩く"
+    ],
+    "photoTip": "境内の許可範囲で根本中堂を正面から。霊廟の公開条件は別に確認します。",
+    "mapReference": "https://maps.app.goo.gl/3oiy6Jux3RVQYcQo6"
   },
   {
     "slug": "ameyoko",
@@ -483,7 +752,15 @@
     "closure": "",
     "official": "https://ameyokoinfo.com/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A1%E6%A8%AA%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-10",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%82%A2%E3%83%A1%E6%A8%AA%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-10&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%82%A2%E3%83%A1%E6%A8%AA%E5%95%86%E5%BA%97%E8%A1%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-10&travelmode=walking",
+    "history": "上野と御徒町を結ぶ高架沿いの商店街で、戦後の商いの歴史を持ちます。",
+    "features": "鉄道の高架と狭い商店通りが並走します。食品の店から衣料や雑貨へ、区間ごとに看板が変わります。",
+    "route": [
+      "上野側入口から高架沿いへ",
+      "乾物や菓子から衣料の通りへ",
+      "御徒町駅側に抜ける"
+    ],
+    "photoTip": "入口の看板は通りの外側から。店先では買い物客の列を避けます。"
   },
   {
     "slug": "ueno-zoo",
@@ -500,8 +777,17 @@
     "hours": "9:30～17:00（入園は16:00まで）",
     "closure": "月曜日（月曜日が祝日や都民の日の場合はその翌日が休園日） 12月29日～1月1日",
     "official": "https://www.tokyo-zoo.net/zoo/ueno/",
-    "map": "https://maps.app.goo.gl/LTWtgXcNaiJxq7hc7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%81%A9%E8%B3%9C%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-83&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%81%A9%E8%B3%9C%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-83",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%81%A9%E8%B3%9C%E4%B8%8A%E9%87%8E%E5%8B%95%E7%89%A9%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-83&travelmode=walking",
+    "history": "上野の動物園は1882年に開園しました。園路は上野台地側の東園から不忍池側の西園へ続きます。",
+    "features": "東園と西園では地形が異なります。動物の展示を軸に、途中の坂と帰りの門を先に地図で押さえます。",
+    "route": [
+      "見たい展示の近くの門を選ぶ",
+      "片側の園を回ってからもう一方へ移る",
+      "不忍池または上野駅側へ出る"
+    ],
+    "photoTip": "園の掲示に従い、動物に向けたフラッシュは使わず、観覧列の後ろから順に見ます。",
+    "mapReference": "https://maps.app.goo.gl/LTWtgXcNaiJxq7hc7"
   },
   {
     "slug": "tokyo-national-museum",
@@ -518,8 +804,24 @@
     "hours": "9:30～17:00 毎週金・土曜日は～19:00 （入館は閉館の30分前まで）",
     "closure": "月曜日（ただし月曜日が祝日または休日の場合は開館し、翌平日に休館）、年末年始その他、臨時休館・臨時開館あり",
     "official": "https://www.tnm.jp/",
-    "map": "https://maps.app.goo.gl/czY6QduWa9yKnvWA7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E5%9B%BD%E7%AB%8B%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9&travelmode=walking",
+    "history": "日本とアジアの文化財を扱い、上野で本館、東洋館、法隆寺宝物館などを公開しています。",
+    "features": "本館と表慶館は外観の構成が異なります。展示は建物ごとにテーマを決めると回りやすくなります。",
+    "route": [
+      "上野駅公園改札から正門へ",
+      "本館で日本美術の展示を見る",
+      "関心に合わせ一館を追加する"
+    ],
+    "photoTip": "正門側の広い場所から本館の軸線を。展示室は作品別の撮影表示を確認します。",
+    "mapReference": "https://maps.app.goo.gl/czY6QduWa9yKnvWA7",
+    "gallery": [
+      {
+        "image": "/images/nearby/tokyo-national-museum-detail.webp",
+        "alt": "東京国立博物館 本館",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1022"
+      }
+    ]
   },
   {
     "slug": "western-art-museum",
@@ -527,7 +829,7 @@
     "area": "上野",
     "operator": "独立行政法人国立美術館",
     "visit": "前庭の彫刻を見てから、ル・コルビュジエが設計した本館へ。作品だけでなく展示室をつなぐスロープや、光の入り方にも目を向けます。",
-    "fee": "",
+    "fee": "常設展は一般500円、大学生250円。企画展は別料金。",
     "source": "https://t-navi.city.taito.lg.jp/spot/1023",
     "image": "/images/nearby/western-art-museum.webp",
     "imageAlt": "国立西洋美術館外観　©国立西洋美術館",
@@ -535,9 +837,24 @@
     "access": "JR上野駅から徒歩約1分 東京メトロ銀座線・日比谷線 上野駅から徒歩約8分 京成電鉄京成上野駅から徒歩約7分",
     "hours": "日曜、火曜～木曜日 9:30～17:30 金曜・土曜日 9:30～20:00",
     "closure": "月曜日 （ただし、月曜日が祝日又は祝日の振替休日となる場合は開館し、翌平日が休館）",
-    "official": "https://www.nmwa.go.jp/",
+    "official": "https://www.nmwa.go.jp/jp/visit/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-7&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E7%AB%8B%E8%A5%BF%E6%B4%8B%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%927-7&travelmode=walking",
+    "history": "松方コレクションを基に開館し、本館はル・コルビュジエの設計です。",
+    "features": "前庭の彫刻から本館のスロープへ。作品の見え方と、建物を巡る動線の両方に目を向けます。",
+    "route": [
+      "上野駅公園改札を出る",
+      "前庭の彫刻を巡る",
+      "本館で展示と建築を観察する"
+    ],
+    "photoTip": "前庭の歩ける範囲から彫刻と本館を重ねます。屋内は展覧会の撮影案内を確認します。",
+    "gallery": [
+      {
+        "image": "/images/nearby/western-art-museum-detail.webp",
+        "alt": "新館1階展示室　©国立西洋美術館",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1023"
+      }
+    ]
   },
   {
     "slug": "tokyo-metropolitan-art-museum",
@@ -554,8 +871,17 @@
     "hours": "9:30～17:30",
     "closure": "第1、第3月曜日（祝日・振替休日の場合は翌日）",
     "official": "https://www.tobikan.jp/",
-    "map": "https://maps.app.goo.gl/JcxN2kcCibP1erN86",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%928-36&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%928-36",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%928-36&travelmode=walking",
+    "history": "上野で公募展や企画展を開催する都立美術館で、赤褐色の外観が目印です。",
+    "features": "複数の展示室があるので、広場から建物を見て、入口では展覧会名と会場階を照合します。",
+    "route": [
+      "上野公園の広場へ向かう",
+      "展覧会名と会場を確かめる",
+      "見学後に広場から外観を眺める"
+    ],
+    "photoTip": "広場側から赤褐色の壁を斜めに写します。展示中の作品は会場の表示が優先です。",
+    "mapReference": "https://maps.app.goo.gl/JcxN2kcCibP1erN86"
   },
   {
     "slug": "ueno-toshogu",
@@ -563,7 +889,7 @@
     "area": "上野",
     "operator": "上野東照宮",
     "visit": "石灯籠の参道をたどると、唐門の彫刻と金色の社殿が見えてきます。透塀の内側からの拝観は、通常の参拝と分けて時間を見ておきます。",
-    "fee": "",
+    "fee": "通常参拝無料。透塀内の拝観は大人700円、小学生300円、未就学児無料。",
     "source": "https://t-navi.city.taito.lg.jp/spot/1026",
     "image": "/images/nearby/ueno-toshogu.webp",
     "imageAlt": "金色堂（社殿）",
@@ -571,9 +897,25 @@
     "access": "JR上野駅から徒歩約10分 東京メトロ銀座線・日比谷線 上野駅から徒歩約10分 京成電鉄京成上野駅から徒歩約12分",
     "hours": "【参拝】 9:00～16:30（10月～2月） 、9:00～17:30（3月～9月） 【拝観、御朱印・御守御札授与】 9:30～16:00（10月～2月） 、9:30～17:00（3月～9月）",
     "closure": "なし",
-    "official": "https://www.uenotoshogu.com/",
-    "map": "https://maps.app.goo.gl/mifrWDUuDckYCuDMA",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8A%E9%87%8E%E6%9D%B1%E7%85%A7%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-88&travelmode=walking"
+    "official": "https://www.uenotoshogu.com/contact/",
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%87%8E%E6%9D%B1%E7%85%A7%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-88",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8A%E9%87%8E%E6%9D%B1%E7%85%A7%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%929-88&travelmode=walking",
+    "history": "徳川家康を祀る上野の神社で、社殿と唐門は江戸の建築を伝えます。",
+    "features": "石灯籠が並ぶ参道から唐門へ進むと、石の色から金色の社殿へ視線が移ります。",
+    "route": [
+      "上野公園から石灯籠の参道へ",
+      "唐門の彫刻を観察して参拝する",
+      "有料拝観する場合は受付へ"
+    ],
+    "photoTip": "参道の端から灯籠の列を撮り、門の彫刻は列が切れたときに短く写します。",
+    "mapReference": "https://maps.app.goo.gl/mifrWDUuDckYCuDMA",
+    "gallery": [
+      {
+        "image": "/images/nearby/ueno-toshogu-detail.webp",
+        "alt": "上野東照宮の社殿",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1026"
+      }
+    ]
   },
   {
     "slug": "ueno-royal-museum",
@@ -590,8 +932,17 @@
     "hours": "10:00～17:00（入館は16:30まで）",
     "closure": "不定休",
     "official": "https://www.ueno-mori.org/",
-    "map": "https://maps.app.goo.gl/gchzXTNgxoXeTJc99",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8A%E9%87%8E%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%921-2&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%87%8E%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%921-2",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E4%B8%8A%E9%87%8E%E3%81%AE%E6%A3%AE%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%921-2&travelmode=walking",
+    "history": "日本美術協会が運営し、上野公園で期間ごとに異なる展覧会を開いています。",
+    "features": "入口の会期と受付の位置が観覧計画の軸です。展示を見た後は公園側の歩道へ出て、次の施設に向かえます。",
+    "route": [
+      "上野駅から園内の坂を上る",
+      "展覧会の入口と券種を確認する",
+      "公園の広場または不忍池側へ進む"
+    ],
+    "photoTip": "外観は案内板と入口が分かる位置から。展示の撮影可否は会期別に確認します。",
+    "mapReference": "https://maps.app.goo.gl/gchzXTNgxoXeTJc99"
   },
   {
     "slug": "shitamachi-museum",
@@ -608,8 +959,17 @@
     "hours": "9:30〜16:30（入館は16:00まで）",
     "closure": "月曜日（祝休日と重なる場合は翌平日）、12月29日から1月3日、特別整理期間中等",
     "official": "https://www.taitogeibun.net/shitamachi/",
-    "map": "https://maps.app.goo.gl/c7YLKGbSzJ3AD6Ue9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%97%E3%81%9F%E3%81%BE%E3%81%A1%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%922-1&travelmode=walking"
+    "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%97%E3%81%9F%E3%81%BE%E3%81%A1%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%922-1",
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%97%E3%81%9F%E3%81%BE%E3%81%A1%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%922-1&travelmode=walking",
+    "history": "台東区の下町の暮らしを伝える博物館で、不忍池近くの本館に生活道具や町の再現があります。",
+    "features": "商家や長屋の入口と、家の中で使われた道具を一緒に見ると、通りと暮らしのつながりが分かります。",
+    "route": [
+      "不忍池の南側から本館へ",
+      "再現された街並みと道具を見る",
+      "池沿いへ戻り上野桜木の別館へは別の地図を使う"
+    ],
+    "photoTip": "池側から本館の外観を。屋内で撮る場合は再現展示ごとの案内を読みます。",
+    "mapReference": "https://maps.app.goo.gl/c7YLKGbSzJ3AD6Ue9"
   },
   {
     "slug": "yokoyama-taikan-memorial",
@@ -627,7 +987,15 @@
     "closure": "月・火・水曜日",
     "official": "https://taikan.tokyo/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%A8%AA%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-4-24",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A8%AA%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-4-24&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A8%AA%E5%B1%B1%E5%A4%A7%E8%A6%B3%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF1-4-24&travelmode=walking",
+    "history": "日本画家・横山大観の住まいを公開し、画家の生活と作品の背景を伝えています。",
+    "features": "座敷から庭へ向く視線と、障子や柱が切り取る空間が見どころです。展示と建物の両方に時間を取ります。",
+    "route": [
+      "不忍池の西側から入口へ",
+      "展示を見て和室や庭の構成に注目する",
+      "池沿いへ出て上野へ戻る"
+    ],
+    "photoTip": "道路から入口を撮るのが手軽です。室内から庭の撮影は施設の案内を優先します。"
   },
   {
     "slug": "kuroda-memorial-hall",
@@ -645,7 +1013,15 @@
     "closure": "月曜日（祝日・休日は営業し翌日休館）、年末年始",
     "official": "https://www.tobunken.go.jp/kuroda/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%BB%92%E7%94%B0%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%BB%92%E7%94%B0%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%BB%92%E7%94%B0%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9213-9&travelmode=walking",
+    "history": "洋画家・黒田清輝を記念する施設で、画業と近代の建築を上野で見学できます。",
+    "features": "通常の展示と特別室の公開が別なので、見たい作品が特別室にある場合は日程が旅程を決めます。",
+    "route": [
+      "上野公園北側から入口へ",
+      "開室情報と公開階を確認する",
+      "建物の外へ出て公園の他館へ"
+    ],
+    "photoTip": "通りの歩道から外観を斜めに。作品撮影は展示室の表示に従います。"
   },
   {
     "slug": "childrens-library",
@@ -663,7 +1039,22 @@
     "closure": "月曜日、祝日（5月5日こどもの日は開館）、第3水曜日（資料整理休館日）、年末年始",
     "official": "https://www.kodomo.go.jp/index.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E9%9A%9B%E5%AD%90%E3%81%A9%E3%82%82%E5%9B%B3%E6%9B%B8%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9212-49",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E9%9A%9B%E5%AD%90%E3%81%A9%E3%82%82%E5%9B%B3%E6%9B%B8%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9212-49&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%BD%E9%9A%9B%E5%AD%90%E3%81%A9%E3%82%82%E5%9B%B3%E6%9B%B8%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E%E5%85%AC%E5%9C%9212-49&travelmode=walking",
+    "history": "旧帝国図書館の建物を活用する国立国会図書館の施設です。子どもの本と図書館建築に出会えます。",
+    "features": "レンガ棟は歴史のある外壁や窓、増築棟は新しい建物の構成を見比べられます。",
+    "route": [
+      "上野公園北側の入口へ",
+      "レンガ棟と公開展示を巡る",
+      "子どもの本の部屋を利用して退館する"
+    ],
+    "photoTip": "敷地の公開範囲からレンガと窓の列を。閲覧中の利用者は写さないようにします。",
+    "gallery": [
+      {
+        "image": "/images/nearby/childrens-library-detail.webp",
+        "alt": "レンガ棟前景　出典：国際子ども図書館ウェブサイト",
+        "source": "https://t-navi.city.taito.lg.jp/spot/1067"
+      }
+    ]
   },
   {
     "slug": "yuyake-dandan",
@@ -681,13 +1072,21 @@
     "closure": "",
     "official": "https://www.city.arakawa.tokyo.jp/a022/shisetsuannai/kankouspot/nippori010.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%95%E3%82%84%E3%81%91%E3%81%A0%E3%82%93%E3%81%A0%E3%82%93+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-13%E4%BB%98%E8%BF%91",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%95%E3%82%84%E3%81%91%E3%81%A0%E3%82%93%E3%81%A0%E3%82%93+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-13%E4%BB%98%E8%BF%91&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%95%E3%82%84%E3%81%91%E3%81%A0%E3%82%93%E3%81%A0%E3%82%93+%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%8D%92%E5%B7%9D%E5%8C%BA%E8%A5%BF%E6%97%A5%E6%9A%AE%E9%87%8C3-13%E4%BB%98%E8%BF%91&travelmode=walking",
+    "history": "御殿坂から谷中銀座へ下る石段で、公募で付けられた名前が日暮里と谷中の境目の目印になりました。",
+    "features": "上段からは商店街を見下ろせ、下段からは石段と御殿坂の高さが分かります。",
+    "route": [
+      "日暮里駅北改札を出て御殿坂へ",
+      "石段上から通りを確認する",
+      "そのまま谷中銀座へ下る"
+    ],
+    "photoTip": "階段の上で通りの中心線を、下で奥行きを取れます。人の流れが切れたときに撮ります。"
   },
   {
     "slug": "sudo-park",
     "name": "須藤公園",
     "area": "千駄木・向丘",
-    "operator": "文京区",
+    "operator": "文京区みどり公園課",
     "tagline": "池のほとりと高台を結ぶ旧邸宅の庭",
     "visit": "千駄木駅から池側へ入り、谷の底から崖の緑を見上げてみましょう。池の前で一休みしてから高低差のある園路へ。雨の後は濡れた段を避け、無理に上の出入口まで進まず池側に戻れます。",
     "access": "千駄木駅から徒歩",
@@ -698,9 +1097,17 @@
     "address": "東京都文京区千駄木3-4",
     "hours": "",
     "closure": "",
-    "official": "",
+    "official": "https://www.city.bunkyo.lg.jp/b014/p003835.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%A0%88%E8%97%A4%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A83-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%A0%88%E8%97%A4%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A83-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%A0%88%E8%97%A4%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A83-4&travelmode=walking",
+    "history": "大聖寺藩の屋敷跡を経て邸宅の庭となり、須藤家から東京市へ寄付された場所です。",
+    "features": "低い側の池と高い側の木立の間に崖の緑が見えます。池側だけの短い散歩と段を上る散歩を分けられます。",
+    "route": [
+      "千駄木駅から池側入口へ",
+      "池を回り滝の方向を見る",
+      "足元に合わせて園路を選ぶ"
+    ],
+    "photoTip": "池の縁から崖と水面を一枚に。植え込みを越えず園路から撮ります。"
   },
   {
     "slug": "former-yasuda-residence",
@@ -719,7 +1126,22 @@
     "closure": "夏季・冬季休館あり",
     "official": "https://www.national-trust.or.jp/protection/index.php?c=protection_view&pk=1491201890",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E5%AE%89%E7%94%B0%E6%A5%A0%E9%9B%84%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A85-20-18",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%AE%89%E7%94%B0%E6%A5%A0%E9%9B%84%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A85-20-18&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E5%AE%89%E7%94%B0%E6%A5%A0%E9%9B%84%E9%82%B8%E5%BA%AD%E5%9C%92+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A85-20-18&travelmode=walking",
+    "history": "実業家・藤田好三郎が造った邸宅が安田家へ渡り、現在は日本ナショナルトラストの保護資産として公開されます。",
+    "features": "客間と日常の部屋で窓越しの庭が異なります。庭の園路を歩ける日と、屋内から見る日を区別します。",
+    "route": [
+      "公開日に千駄木五丁目の受付へ",
+      "部屋のしつらえと窓を見比べる",
+      "案内されている範囲で庭を眺める"
+    ],
+    "photoTip": "フラッシュや三脚を使わず、窓越しの庭を静止して短く撮ります。家の通路は空けます。",
+    "gallery": [
+      {
+        "image": "/images/nearby/former-yasuda-residence-detail.webp",
+        "alt": "旧安田楠雄邸の庭に面する室内",
+        "source": "https://b-kanko.jp/spot/381"
+      }
+    ]
   },
   {
     "slug": "mori-ogai-museum",
@@ -738,7 +1160,15 @@
     "closure": "原則第4火曜、年末年始、展示替え期間など",
     "official": "https://moriogai-kinenkan.jp/modules/contents/index.php?content_id=31",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%96%87%E4%BA%AC%E5%8C%BA%E7%AB%8B%E6%A3%AE%E9%B7%97%E5%A4%96%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A81-23-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%87%E4%BA%AC%E5%8C%BA%E7%AB%8B%E6%A3%AE%E9%B7%97%E5%A4%96%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A81-23-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%87%E4%BA%AC%E5%8C%BA%E7%AB%8B%E6%A3%AE%E9%B7%97%E5%A4%96%E8%A8%98%E5%BF%B5%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A81-23-4&travelmode=walking",
+    "history": "森鷗外が晩年を過ごした旧居・観潮楼の場所に建つ区立記念館です。原稿や書簡から作品の背景をたどれます。",
+    "features": "団子坂から現代の外観を見るだけでも高台が分かります。館内では展示テーマに沿って作品と街を結び付けます。",
+    "route": [
+      "千駄木駅から団子坂を上る",
+      "入口で展示テーマを確認して観覧する",
+      "旧居跡の案内を見て根津へ下る"
+    ],
+    "photoTip": "坂の歩道から外観と坂の勾配を。原稿や手紙は展示の撮影案内を確認します。"
   },
   {
     "slug": "dango-zaka",
@@ -757,13 +1187,21 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%9B%A3%E5%AD%90%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A8%E4%BA%8C%E4%B8%81%E7%9B%AE%E3%83%BB%E4%B8%89%E4%B8%81%E7%9B%AE%E3%81%AE%E5%A2%83",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%A3%E5%AD%90%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A8%E4%BA%8C%E4%B8%81%E7%9B%AE%E3%83%BB%E4%B8%89%E4%B8%81%E7%9B%AE%E3%81%AE%E5%A2%83&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%9B%A3%E5%AD%90%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%8D%83%E9%A7%84%E6%9C%A8%E4%BA%8C%E4%B8%81%E7%9B%AE%E3%83%BB%E4%B8%89%E4%B8%81%E7%9B%AE%E3%81%AE%E5%A2%83&travelmode=walking",
+    "history": "坂名の由来には複数の説があり、現在も千駄木駅側と本郷台地を結ぶ生活道路として使われます。",
+    "features": "坂下から西を向くと建物の高さが段々に変わります。途中の記念館と坂の位置関係を見ます。",
+    "route": [
+      "千駄木駅側の坂下に立つ",
+      "歩道で森鷗外記念館まで上る",
+      "勾配を避けたい日は上から下る"
+    ],
+    "photoTip": "坂下の交差点を外した歩道から坂の線を。車道に出ないでください。"
   },
   {
     "slug": "soseki-former-residence",
     "name": "夏目漱石旧居跡（猫の家）",
     "area": "千駄木・向丘",
-    "operator": "現地案内の問い合わせ先：文京区",
+    "operator": "日本医科大学（史跡所在地）",
     "tagline": "漱石が『吾輩は猫である』を書いた場所",
     "visit": "住宅地の道から旧居跡の案内を読み、作品の舞台となった千駄木を歩きます。ここで見るのは旧居の所在地と案内です。家の内部を見学する旅程にせず、通りをふさがない短い立ち寄りに。",
     "access": "本駒込駅または東大前駅から向丘二丁目へ",
@@ -774,9 +1212,17 @@
     "address": "東京都文京区向丘2-20-7",
     "hours": "道路から案内板を見学",
     "closure": "",
-    "official": "",
+    "official": "https://www.city.bunkyo.lg.jp/b014/p003775.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3%E6%97%A7%E5%B1%85%E8%B7%A1%EF%BC%88%E7%8C%AB%E3%81%AE%E5%AE%B6%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-20-7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3%E6%97%A7%E5%B1%85%E8%B7%A1%EF%BC%88%E7%8C%AB%E3%81%AE%E5%AE%B6%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-20-7&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%A4%8F%E7%9B%AE%E6%BC%B1%E7%9F%B3%E6%97%A7%E5%B1%85%E8%B7%A1%EF%BC%88%E7%8C%AB%E3%81%AE%E5%AE%B6%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-20-7&travelmode=walking",
+    "history": "英国留学から帰った夏目漱石が住み、『吾輩は猫である』を書いた場所として案内板が立ちます。",
+    "features": "案内板は旧居の所在地を伝えます。現在の通りと、作品の時代の住まいを区別して読みます。",
+    "route": [
+      "本駒込駅または東大前駅から向丘へ",
+      "通りから旧居跡の案内板を読む",
+      "寺町の道へ進む"
+    ],
+    "photoTip": "道から案内板を短く撮ります。敷地や入口の利用を妨げないようにします。"
   },
   {
     "slug": "kogenji-temple",
@@ -795,7 +1241,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%85%89%E6%BA%90%E5%AF%BA%EF%BC%88%E9%A7%92%E8%BE%BC%E5%A4%A7%E8%A6%B3%E9%9F%B3%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-38-22",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%89%E6%BA%90%E5%AF%BA%EF%BC%88%E9%A7%92%E8%BE%BC%E5%A4%A7%E8%A6%B3%E9%9F%B3%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-38-22&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%85%89%E6%BA%90%E5%AF%BA%EF%BC%88%E9%A7%92%E8%BE%BC%E5%A4%A7%E8%A6%B3%E9%9F%B3%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-38-22&travelmode=walking",
+    "history": "光源寺は江戸初期に現在地へ移り、駒込大観音と呼ばれる十一面観音で知られています。",
+    "features": "大きな観音像を納める堂の高さを、門から入った位置と堂前で見比べます。",
+    "route": [
+      "向丘二丁目の光源寺の門を探す",
+      "堂の外から高さと形を見る",
+      "参拝後に清林寺の通りへ"
+    ],
+    "photoTip": "堂に近づきすぎず参道脇から高さを入れます。内部の撮影は寺の案内に従います。"
   },
   {
     "slug": "seirinji-temple",
@@ -814,7 +1268,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%9E%97%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-3",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B8%85%E6%9E%97%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-3&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B8%85%E6%9E%97%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-3&travelmode=walking",
+    "history": "向丘の寺町に位置し、境内の牡丹と、飛鳥時代の様式を取り入れた三重塔の取り組みで紹介されています。",
+    "features": "花の時期と塔の公開は別に案内されます。通常の参拝では門前から進める範囲を確認します。",
+    "route": [
+      "向丘の寺町から門へ",
+      "当日の案内を見て参拝する",
+      "牡丹か塔が目的の日はその公開動線を使う"
+    ],
+    "photoTip": "花越しの建物を撮る場合も園路を使い、花壇や立入制限の内側へ入りません。"
   },
   {
     "slug": "eishoin-temple",
@@ -833,7 +1295,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%A0%84%E6%9D%BE%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%84%E6%9D%BE%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-7&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%84%E6%9D%BE%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-35-7&travelmode=walking",
+    "history": "神田で開かれた後、江戸初期に向丘へ移った寺です。近隣の寺とともに寺町の来歴を伝えます。",
+    "features": "門と道の高さの違い、左右の境界を見て、境内が街路にどう接するかを確かめます。",
+    "route": [
+      "本駒込駅から向丘二丁目に向かう",
+      "門前で栄松院の表示を確かめる",
+      "清林寺側の生活道路を進む"
+    ],
+    "photoTip": "寺名と門を歩道から。法要や墓参のための車が入るときは位置を譲ります。"
   },
   {
     "slug": "jotanji-temple",
@@ -852,7 +1322,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%B8%B8%E7%AB%AF%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-29-10",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B8%B8%E7%AB%AF%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-29-10&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%B8%B8%E7%AB%AF%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%90%91%E4%B8%982-29-10&travelmode=walking",
+    "history": "宗派の変遷を経た寺で、現在の向丘には明治期に移りました。",
+    "features": "門前の寺名と境界の石に目を向けると、寺院が近接する町の中でも入口を見分けやすくなります。",
+    "route": [
+      "本駒込駅から向丘二丁目へ",
+      "寺名を確認して参拝の案内を読む",
+      "門外へ戻って寺町を抜ける"
+    ],
+    "photoTip": "門と寺名の石を道路側から。隣寺の境内や墓地を写す角度は避けます。"
   },
   {
     "slug": "nezu-shrine",
@@ -871,7 +1349,22 @@
     "closure": "",
     "official": "https://nedujinja.or.jp/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-28-9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-28-9&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%B9%E6%B4%A5%E7%A5%9E%E7%A4%BE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-28-9&travelmode=walking",
+    "history": "現在の社殿は徳川綱吉の時代に造営され、楼門、唐門、透塀などが江戸の神社建築を伝えます。",
+    "features": "楼門と唐門を順に見ると参道から社殿までの入り方が分かります。朱の鳥居が続く乙女稲荷は別の動線で回ります。",
+    "route": [
+      "根津駅から表参道へ",
+      "楼門を通り社殿で参拝する",
+      "乙女稲荷側へ回って混雑時は通り抜ける"
+    ],
+    "photoTip": "透塀と唐門を参道脇から。狭い鳥居の列では長く立ち止まりません。",
+    "gallery": [
+      {
+        "image": "/images/nearby/nezu-shrine-detail.webp",
+        "alt": "根津神社・乙女稲荷の鳥居",
+        "source": "https://b-kanko.jp/spot/229"
+      }
+    ]
   },
   {
     "slug": "nezu-church",
@@ -890,7 +1383,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%A0%B9%E6%B4%A5%E6%95%99%E4%BC%9A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-19-6",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%B9%E6%B4%A5%E6%95%99%E4%BC%9A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-19-6&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%A0%B9%E6%B4%A5%E6%95%99%E4%BC%9A+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A51-19-6&travelmode=walking",
+    "history": "大正期の木造礼拝堂で、震災と戦災を経て根津に残る近代洋風建築です。",
+    "features": "外から窓と屋根の形を見ます。礼拝堂内部の扇形の配置は、公開の機会に教会の案内に従って見学します。",
+    "route": [
+      "根津駅から路地へ入る",
+      "通りから窓と正面を見る",
+      "根津神社側の通りへ進む"
+    ],
+    "photoTip": "道の向かいまたは脇から窓と屋根を。玄関前と車の進路を空けます。"
   },
   {
     "slug": "shin-zaka-nezu",
@@ -909,7 +1410,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%9D%82%EF%BC%88%E6%A0%B9%E6%B4%A5%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A5%E4%B8%80%E4%B8%81%E7%9B%AE%E3%83%BB%E5%90%91%E4%B8%98%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%B0%E5%9D%82%EF%BC%88%E6%A0%B9%E6%B4%A5%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A5%E4%B8%80%E4%B8%81%E7%9B%AE%E3%83%BB%E5%90%91%E4%B8%98%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%B0%E5%9D%82%EF%BC%88%E6%A0%B9%E6%B4%A5%EF%BC%89+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%A0%B9%E6%B4%A5%E4%B8%80%E4%B8%81%E7%9B%AE%E3%83%BB%E5%90%91%E4%B8%98%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking",
+    "history": "根津の谷と本郷通り側の台地を行き来するために造られた坂です。",
+    "features": "坂を上るにつれ路地の視点が上がります。神社側だけを訪ねる日には坂を下る向きにすると歩きやすくなります。",
+    "route": [
+      "根津神社側で坂の入口を確認",
+      "歩道を使い台地へ向かう",
+      "本郷通り側で次の目的地に分岐する"
+    ],
+    "photoTip": "坂下の平らな位置から路面の勾配を。住宅の入口は画角から外します。"
   },
   {
     "slug": "yayoi-yumeji-museums",
@@ -928,7 +1437,15 @@
     "closure": "",
     "official": "https://www.yayoi-yumeji-museum.jp/guide/visit.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%BC%A5%E7%94%9F2-4-3%28%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%29+%E5%BC%A5%E7%94%9F2-4-2%28%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8%29",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%BC%A5%E7%94%9F2-4-3%28%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%29+%E5%BC%A5%E7%94%9F2-4-2%28%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8%29&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E5%BC%A5%E7%94%9F2-4-3%28%E5%BC%A5%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8%29+%E5%BC%A5%E7%94%9F2-4-2%28%E7%AB%B9%E4%B9%85%E5%A4%A2%E4%BA%8C%E7%BE%8E%E8%A1%93%E9%A4%A8%29&travelmode=walking",
+    "history": "弥生美術館は挿絵文化を、竹久夢二美術館は夢二の作品を中心に紹介し、二館を同じ建物内で巡れます。",
+    "features": "挿絵と夢二の作品を続けて見ると、印刷物と絵画で線や色がどう使われるか比べられます。",
+    "route": [
+      "根津駅から弥生へ上る",
+      "受付で二館の会期を確認する",
+      "興味のある展示側から順に回る"
+    ],
+    "photoTip": "坂側から入口と館名を。展示作品の撮影条件は会期ごとの表示が優先です。"
   },
   {
     "slug": "former-iseya-pawnshop",
@@ -947,7 +1464,15 @@
     "closure": "",
     "official": "https://www.city.bunkyo.lg.jp/b014/p003738.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%97%A7%E4%BC%8A%E5%8B%A2%E5%B1%8B%E8%B3%AA%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B75-9-4",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E4%BC%8A%E5%8B%A2%E5%B1%8B%E8%B3%AA%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B75-9-4&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%97%A7%E4%BC%8A%E5%8B%A2%E5%B1%8B%E8%B3%AA%E5%BA%97+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B75-9-4&travelmode=walking",
+    "history": "樋口一葉が菊坂に住んだころに通ったとされる質屋です。建物所有者と区が協働して内部を公開します。",
+    "features": "店として使われた見世、保存された土蔵と座敷を見比べると、商いと生活の境目が分かります。",
+    "route": [
+      "本郷三丁目から菊坂を下る",
+      "道沿いから見世と土蔵を確認する",
+      "開催日は受付の案内に沿って内部へ"
+    ],
+    "photoTip": "軒と入口を通りから斜めに。内部や私有範囲は公開日の案内に従います。"
   },
   {
     "slug": "bunkyo-history-museum",
@@ -966,7 +1491,22 @@
     "closure": "月曜・第4火曜ほか。2026年12月21日～2027年3月1日は設備工事で休館。",
     "official": "https://www.city.bunkyo.lg.jp/rekishikan/index.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%96%87%E4%BA%AC%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E2%88%929%E2%88%9229",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%87%E4%BA%AC%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E2%88%929%E2%88%9229&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%96%87%E4%BA%AC%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E2%88%929%E2%88%9229&travelmode=walking",
+    "history": "文京区の地域博物館として開館し、江戸以降の町の発展と文学者ゆかりの資料を紹介しています。",
+    "features": "展示で台地と谷を確認した後に菊坂へ向かうと、模型や地図で見た地形を歩いて確かめられます。",
+    "route": [
+      "本郷三丁目か春日から館へ",
+      "地形と町の展示を先に見る",
+      "菊坂または炭団坂へ出る"
+    ],
+    "photoTip": "建物の外観は入口の脇から。館内は展示替えや撮影の案内を確認します。",
+    "gallery": [
+      {
+        "image": "/images/nearby/bunkyo-history-museum-detail.webp",
+        "alt": "文京ふるさと歴史館の展示室",
+        "source": "https://b-kanko.jp/spot/223"
+      }
+    ]
   },
   {
     "slug": "kiku-zaka",
@@ -985,7 +1525,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E8%8F%8A%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E4%BA%94%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%8F%8A%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E4%BA%94%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E8%8F%8A%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E4%BA%94%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking",
+    "history": "明治以降の文学者が暮らした坂道で、樋口一葉が通った旧伊勢屋質店も道沿いに残ります。",
+    "features": "傾斜の緩い本通りと、台地側へ上る急な横道を比較すると、本郷の谷の形が見えます。",
+    "route": [
+      "本郷通り側から坂を下る",
+      "旧伊勢屋質店を外から見る",
+      "谷側から春日駅へ向かう"
+    ],
+    "photoTip": "道の端から軒と下り坂を一枚に。私宅の戸口が中心になる構図は避けます。"
   },
   {
     "slug": "kinotoko-site",
@@ -1002,9 +1550,17 @@
     "address": "東京都文京区本郷2-38-9",
     "hours": "",
     "closure": "",
-    "official": "",
+    "official": "https://www.city.bunkyo.lg.jp/b014/p003759.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%96%9C%E4%B9%8B%E5%BA%8A%E8%B7%A1+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-38-9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%96%9C%E4%B9%8B%E5%BA%8A%E8%B7%A1+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-38-9&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%96%9C%E4%B9%8B%E5%BA%8A%E8%B7%A1+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-38-9&travelmode=walking",
+    "history": "石川啄木が家族と理髪店の二階に暮らした場所です。旧家屋は愛知県犬山市の博物館明治村に移築され、本郷では当時の所在地をたどれます。",
+    "features": "本郷通りの歩道から案内を読むと、大通りに面した小さな生活空間だったことが想像できます。",
+    "route": [
+      "本郷三丁目駅から通り沿いへ",
+      "店の出入りを避けて案内を読む",
+      "次に菊坂の文学史跡へ向かう"
+    ],
+    "photoTip": "外の標示だけを短く。営業中の店内や利用客は撮りません。"
   },
   {
     "slug": "university-of-tokyo-akamon",
@@ -1023,7 +1579,15 @@
     "closure": "",
     "official": "https://www.u-tokyo.ac.jp/ja/students/campus-life/public02_06.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E8%B5%A4%E9%96%80+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B77-3-1",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E8%B5%A4%E9%96%80+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B77-3-1&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E8%B5%A4%E9%96%80+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B77-3-1&travelmode=walking",
+    "history": "江戸後期に加賀藩前田家の屋敷の門として建ち、東京大学本郷キャンパスの外観を象徴する建物です。",
+    "features": "屋根の反りと左右の番所に注目します。耐震対策で通行できない時期は、公道から見える範囲で観察します。",
+    "route": [
+      "本郷三丁目駅から本郷通りを北へ",
+      "赤門を通り側から見る",
+      "構内へ行く場合は現在開いている門へ"
+    ],
+    "photoTip": "歩道の安全な位置から屋根と番所を入れます。囲いの内側に入らないでください。"
   },
   {
     "slug": "yumicho-camphor",
@@ -1042,7 +1606,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E9%83%B7%E5%BC%93%E7%94%BA%E3%81%AE%E5%A4%A7%E3%82%AF%E3%82%B9+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-28-32",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%AC%E9%83%B7%E5%BC%93%E7%94%BA%E3%81%AE%E5%A4%A7%E3%82%AF%E3%82%B9+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-28-32&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%AC%E9%83%B7%E5%BC%93%E7%94%BA%E3%81%AE%E5%A4%A7%E3%82%AF%E3%82%B9+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-28-32&travelmode=walking",
+    "history": "本郷弓町の名で紹介される大クスで、市街地の建物の間に大きな幹と樹冠が残っています。",
+    "features": "幹の太さだけでなく、枝がビルの間から伸びる方向を見上げると、街区と木の大きさを比較できます。",
+    "route": [
+      "本郷三丁目駅から弓町の路地へ",
+      "公道から大クスを見上げる",
+      "大通りへ戻り本郷の南側へ"
+    ],
+    "photoTip": "歩道から幹と建物の縁を入れると大きさが出ます。植え込みの内側には入りません。"
   },
   {
     "slug": "hosho-noh-theater",
@@ -1061,7 +1633,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E5%AE%9D%E7%94%9F%E8%83%BD%E6%A5%BD%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-5-9",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AE%9D%E7%94%9F%E8%83%BD%E6%A5%BD%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-5-9&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E5%AE%9D%E7%94%9F%E8%83%BD%E6%A5%BD%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B71-5-9&travelmode=walking",
+    "history": "能を上演する宝生会の劇場で、現在の能楽堂は水道橋寄りに建ちます。",
+    "features": "檜の舞台と橋掛かりがどの角度から見えるか、座席図を先に見ると楽しみ方を選べます。",
+    "route": [
+      "水道橋駅から劇場入口へ",
+      "公演の受付から指定席に進む",
+      "開演前に橋掛かりの位置を確かめる"
+    ],
+    "photoTip": "建物外から劇場名を撮れます。公演中は主催者の撮影ルールに従います。"
   },
   {
     "slug": "hongo-waterworks-garden",
@@ -1080,7 +1660,15 @@
     "closure": "12月28日～1月4日",
     "official": "https://www.city.bunkyo.lg.jp/b014/p003838.html",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E9%83%B7%E7%B5%A6%E6%B0%B4%E6%89%80%E5%85%AC%E8%8B%91+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%AC%E9%83%B7%E7%B5%A6%E6%B0%B4%E6%89%80%E5%85%AC%E8%8B%91+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9C%AC%E9%83%B7%E7%B5%A6%E6%B0%B4%E6%89%80%E5%85%AC%E8%8B%91+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7&travelmode=walking",
+    "history": "本郷給水所の配水池上部を利用し、文京区が公苑として開設しました。",
+    "features": "雑木林を意識した区画と、開けたバラ園を見比べます。季節に応じて日陰の園路を選べます。",
+    "route": [
+      "本郷二丁目の入口から園路へ",
+      "雑木林側を歩く",
+      "バラ園を見て給水所の外へ戻る"
+    ],
+    "photoTip": "花壇の端から列と背景を合わせます。園路を外れず植栽に触れないようにします。"
   },
   {
     "slug": "tokyo-waterworks-museum",
@@ -1099,7 +1687,15 @@
     "closure": "第4月曜（休日の場合は翌日）と12月28日～1月4日",
     "official": "https://www.suidorekishi.jp/guide/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B0%B4%E9%81%93%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7-1",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B0%B4%E9%81%93%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7-1&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B0%B4%E9%81%93%E6%AD%B4%E5%8F%B2%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-7-1&travelmode=walking",
+    "history": "江戸の上水から近代水道までを扱う、東京都水道局の施設です。本郷給水所に設けられました。",
+    "features": "木で作られた水の通り道と近代の配水設備を比べます。建物の階でテーマが分かれます。",
+    "route": [
+      "本郷二丁目から館の入口へ",
+      "江戸上水と木樋の展示を見る",
+      "近代設備を見て公苑へ向かう"
+    ],
+    "photoTip": "展示模型や器具は撮影表示に従います。入口近くなら建物名を背景にできます。"
   },
   {
     "slug": "yushima-tenmangu",
@@ -1114,11 +1710,26 @@
     "image": "/images/nearby/yushima-tenmangu.webp",
     "imageAlt": "湯島天満宮",
     "address": "東京都文京区湯島3-30-1",
-    "hours": "",
+    "hours": "参拝 6:00～20:00。授与所と宝物殿は別時間。",
     "closure": "",
     "official": "https://www.yushimatenjin.or.jp/",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B63-30-1",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B63-30-1&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B9%AF%E5%B3%B6%E5%A4%A9%E6%BA%80%E5%AE%AE+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B63-30-1&travelmode=walking",
+    "history": "菅原道真を祀る湯島の神社で、学業祈願と梅で知られます。",
+    "features": "銅製の鳥居と木造の社殿では材の色が違います。梅の季節は参拝の列と花を見る動線を分けます。",
+    "route": [
+      "湯島駅から天神下へ",
+      "坂を上り社殿で参拝する",
+      "境内の梅や鳥居を回る"
+    ],
+    "photoTip": "梅と社殿を合わせる場合も通路の縁から。枝を引き寄せないでください。",
+    "gallery": [
+      {
+        "image": "/images/nearby/yushima-tenmangu-detail.webp",
+        "alt": "湯島天満宮の境内に咲く梅",
+        "source": "https://b-kanko.jp/spot/218"
+      }
+    ]
   },
   {
     "slug": "yushima-seido",
@@ -1137,7 +1748,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%B3%B6%E8%81%96%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-4-25",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B9%AF%E5%B3%B6%E8%81%96%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-4-25&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E6%B9%AF%E5%B3%B6%E8%81%96%E5%A0%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-4-25&travelmode=walking",
+    "history": "江戸幕府が移した孔子廟を起点とし、現在の大成殿は関東大震災後の再建です。",
+    "features": "黒い建築と広い前庭、石段の組み合わせが特徴です。堂内の拝観条件は境内の開門と別に確認します。",
+    "route": [
+      "御茶ノ水駅から入口へ",
+      "石段を上り大成殿の正面に立つ",
+      "公開範囲に沿って門へ戻る"
+    ],
+    "photoTip": "前庭の端から黒い正面と石段を入れます。堂内は当日の案内を確認します。"
   },
   {
     "slug": "reiunji-temple",
@@ -1156,7 +1775,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%9C%8A%E9%9B%B2%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B62-21-6",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%9C%8A%E9%9B%B2%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B62-21-6&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%9C%8A%E9%9B%B2%E5%AF%BA+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B62-21-6&travelmode=walking",
+    "history": "徳川綱吉の時代に将軍家の祈願寺として開かれた湯島の寺です。",
+    "features": "道から門を通した視線と、境内の堂の配置を見ます。現在の堂は創建当時とは異なる時代の建物です。",
+    "route": [
+      "大通りから湯島二丁目の門へ",
+      "掲示を見て参拝する",
+      "湯島天満宮側へ歩く"
+    ],
+    "photoTip": "寺門の正面を通りの脇から。法要の出入りを妨げない場所を選びます。"
   },
   {
     "slug": "rinshoin-temple",
@@ -1175,7 +1802,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%BA%9F%E7%A5%A5%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B64-1-8",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%BA%9F%E7%A5%A5%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B64-1-8&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%BA%9F%E7%A5%A5%E9%99%A2+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B64-1-8&travelmode=walking",
+    "history": "春日局ゆかりの寺で、境内には春日局の墓があります。",
+    "features": "門から堂へ進む道と墓域への動線は分けて考えます。墓石の形は参拝案内に従って静かに見ます。",
+    "route": [
+      "湯島四丁目から門へ",
+      "参拝の案内を確認する",
+      "開かれている範囲を見学し門へ戻る"
+    ],
+    "photoTip": "門と寺名は外側から。墓域での撮影は参拝者と掲示を優先します。"
   },
   {
     "slug": "muen-zaka",
@@ -1194,7 +1829,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E7%84%A1%E7%B8%81%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B6%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E7%84%A1%E7%B8%81%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B6%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E7%84%A1%E7%B8%81%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B6%E5%9B%9B%E4%B8%81%E7%9B%AE%E3%83%BB%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B1%A0%E4%B9%8B%E7%AB%AF%E4%B8%80%E4%B8%81%E7%9B%AE%E3%81%AE%E9%96%93&travelmode=walking",
+    "history": "森鷗外の小説『雁』に登場する坂で、湯島と池之端の境を上ります。",
+    "features": "長い塀と斜面の組み合わせを見ると、池の低地と本郷側の台地の距離が感じられます。",
+    "route": [
+      "池之端側で坂下へ",
+      "塀沿いを上り勾配の変化を見る",
+      "反対側へ抜けて本郷へ"
+    ],
+    "photoTip": "坂下の余裕のある歩道から塀の線を取ります。車の出入りに気を配ります。"
   },
   {
     "slug": "abumi-zaka",
@@ -1213,7 +1856,15 @@
     "closure": "",
     "official": "",
     "map": "https://www.google.com/maps/search/?api=1&query=%E9%90%99%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%90%99%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E9%90%99%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B7%E5%9B%9B%E4%B8%81%E7%9B%AE&travelmode=walking",
+    "history": "菊坂の周辺に残る坂の一つで、名称には職人や坂の形にまつわる由来が伝わります。",
+    "features": "石垣に沿う細い坂は、底から見上げると菊坂との高低差が分かります。",
+    "route": [
+      "菊坂側から入口を確認",
+      "石垣に沿って緩めの歩幅で上る",
+      "台地側から大通りへ戻る"
+    ],
+    "photoTip": "下側から石垣と道の傾きを合わせます。人や自転車が通るときは道を譲ります。"
   },
   {
     "slug": "origami-kaikan",
@@ -1232,7 +1883,15 @@
     "closure": "",
     "official": "https://origamikaikan.co.jp/lp/index.php?lpid=25",
     "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%81%8A%E3%82%8A%E3%81%8C%E3%81%BF%E4%BC%9A%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-7-14",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%81%8A%E3%82%8A%E3%81%8C%E3%81%BF%E4%BC%9A%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-7-14&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E3%81%8A%E3%82%8A%E3%81%8C%E3%81%BF%E4%BC%9A%E9%A4%A8+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%B9%AF%E5%B3%B61-7-14&travelmode=walking",
+    "history": "和紙や折り紙を扱う会館で、染め紙や紙工芸を見学・体験できる施設へ発展しました。",
+    "features": "ギャラリーでは色紙の重なりと折り方を見ます。工房見学や講習は売り場の利用と条件が異なります。",
+    "route": [
+      "御茶ノ水駅から湯島一丁目へ",
+      "展示と売り場の階を確認する",
+      "講習は予約条件に沿って移動する"
+    ],
+    "photoTip": "展示品は撮影表示を確認し、許可されるものは紙の重なりが見える角度で。"
   },
   {
     "slug": "kaneyasu-building",
@@ -1247,11 +1906,19 @@
     "address": "文京区本郷2-40-11",
     "hours": "",
     "closure": "",
-    "official": "",
+    "official": "https://www.city.bunkyo.lg.jp/b014/p003737.html",
     "image": "/images/nearby/kaneyasu-building.webp",
     "imageAlt": "かねやすビル",
     "map": "https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%AD%E3%82%84%E3%81%99%E3%83%93%E3%83%AB+%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-40-11",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%8B%E3%81%AD%E3%82%84%E3%81%99%E3%83%93%E3%83%AB+%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-40-11&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E3%81%8B%E3%81%AD%E3%82%84%E3%81%99%E3%83%93%E3%83%AB+%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B72-40-11&travelmode=walking",
+    "history": "「本郷もかねやすまでは江戸の内」と詠まれた場所で、本郷通りの歴史を伝える目印です。",
+    "features": "交差点に立つ位置に注目。菊坂の谷とは異なる、本郷通りの人の流れを短い外観見学で感じられます。",
+    "route": [
+      "本郷三丁目駅から交差点へ",
+      "歩道から建物の位置を確認する",
+      "本郷通りを赤門の方向へ進む"
+    ],
+    "photoTip": "向かい側から街角と建物を。横断歩道の待ち列を空けます。"
   },
   {
     "slug": "tandon-zaka",
@@ -1270,6 +1937,14 @@
     "image": "/images/nearby/tandon-zaka.webp",
     "imageAlt": "炭団坂",
     "map": "https://www.google.com/maps/search/?api=1&query=%E7%82%AD%E5%9B%A3%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E4%B8%81%E7%9B%AE32%E7%95%AA%E3%83%BB35%E7%95%AA%E3%81%AE%E9%96%93",
-    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E7%82%AD%E5%9B%A3%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E4%B8%81%E7%9B%AE32%E7%95%AA%E3%83%BB35%E7%95%AA%E3%81%AE%E9%96%93&travelmode=walking"
+    "directions": "https://www.google.com/maps/dir/?api=1&origin=%E6%97%A5%E6%9A%AE%E9%87%8C%E9%A7%85+%E6%9D%B1%E4%BA%AC%E9%83%BD&destination=%E7%82%AD%E5%9B%A3%E5%9D%82+%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%87%E4%BA%AC%E5%8C%BA%E6%9C%AC%E9%83%B74%E4%B8%81%E7%9B%AE32%E7%95%AA%E3%83%BB35%E7%95%AA%E3%81%AE%E9%96%93&travelmode=walking",
+    "history": "本郷の台地と菊坂側の谷を結ぶ階段です。坂の上は坪内逍遙や旧常盤会寄宿舎ゆかりの場所として知られます。",
+    "features": "段が連続する急斜面なので、坂上と坂下の両方で高低差を観察できます。階段を避ける場合は菊坂側の緩い道へ。",
+    "route": [
+      "本郷四丁目の坂上へ",
+      "足元を確かめて階段を下る",
+      "菊坂側で振り返り谷の幅を見る"
+    ],
+    "photoTip": "上下の平らな場所から階段の奥行きを撮ります。段の途中では立ち止まりません。"
   }
 ]

@@ -679,7 +679,14 @@ const breadcrumbSchema = {
           ))}
         </div>
 
-        <a href="/nearby/" class="mt-6 inline-block font-bold text-indigo underline underline-offset-4">周辺スポットの詳しいガイドを見る →</a>
+        <div class="mt-8 rounded-[1.6rem] border border-indigo/10 bg-paper-light p-6 sm:p-8" aria-labelledby="nearby-visit">
+          <h3 id="nearby-visit" class="font-serif text-2xl text-indigo">周辺を歩く</h3>
+          <div class="mt-4 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-indigo">
+            <a href="/nearby/" class="underline underline-offset-4">周辺スポットの詳しいガイドを見る →</a>
+            <a href="/nearby/sendagi-nezu-hongo-walk/" class="underline underline-offset-4">千駄木・根津・本郷の半日コース →</a>
+            <a href="/nearby/#ueno" class="underline underline-offset-4">上野の美術館・博物館 →</a>
+          </div>
+        </div>
 
         <div class="mt-8 rounded-[1.8rem] bg-indigo p-7 text-white sm:p-10">
           <div class="grid gap-8 lg:grid-cols-[1fr_1.35fr] lg:items-center">
