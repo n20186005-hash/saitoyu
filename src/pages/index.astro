@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import MemoryCardStudio from '@/components/MemoryCardStudio.astro';
 import Weather from '@/components/Weather.astro';
+import { nearbyUrl } from '@/data/nearby';
 
 const mapUrl = 'https://www.google.com/maps/place/Sait%C5%8D+Yu/data=!4m7!3m6!1s0x60188e7f59a32057:0xe076bfad049e7598!8m2!3d35.729335!4d139.773033!16s%2Fg%2F11bw2j17zz';
 const mapEmbedSrc = 'https://www.google.com/maps?q=35.729335,139.773033&z=16&output=embed';
@@ -93,31 +94,37 @@ const foods = [
 const nearbySpots = [
   {
     name: '日暮里繊維街',
+    slug: 'nippori-fabric-town',
     time: '徒歩約8〜12分',
     copy: '生地、ボタン、革、手芸用品が集まる約1kmの通り。ものづくり好きなら、入浴前に時間を多めに。',
   },
   {
     name: '夕やけだんだん',
+    slug: 'yuyake-dandan',
     time: '徒歩約10分',
     copy: '谷中銀座へ下る階段。名前のとおり夕景が似合い、下町散歩の始まりと終わりをつなぎます。',
   },
   {
     name: '谷中銀座商店街',
+    slug: 'yanaka-ginza',
     time: '徒歩約12分',
     copy: '惣菜、甘味、雑貨が並ぶ昔ながらの商店街。食べ歩きは、銭湯に入る前の軽めがおすすめです。',
   },
   {
     name: '下御隠殿橋',
+    slug: 'shimogoinden-bridge',
     time: '徒歩約6分',
     copy: 'JRや新幹線が行き交う線路を見下ろせる橋。短時間でも日暮里らしい鉄道風景に出会えます。',
   },
   {
     name: '朝倉彫塑館',
+    slug: 'asakura-museum',
     time: '徒歩約10分',
     copy: '彫刻家・朝倉文夫の住居兼アトリエ。建築、中庭、彫刻を静かに巡りたい日に組み合わせたい場所です。',
   },
   {
     name: '諏方神社',
+    slug: 'suwa-shrine',
     time: '徒歩約14分',
     copy: '西日暮里の高台に鎮座する地域の鎮守。境内から線路側を望み、町の起伏を感じる散歩へ。',
   },
@@ -549,6 +556,8 @@ const breadcrumbSchema = {
           </div>
         </div>
       </div>
+    </section>
+
     <section class="section-pad">
       <div class="container-shell">
         <div class="flex flex-col justify-between gap-7 lg:flex-row lg:items-end">
@@ -661,7 +670,7 @@ const breadcrumbSchema = {
                 <div class="flex items-center justify-between gap-3">
                   <span class="font-mono text-xs text-copper">0{index + 1}</span>
                 </div>
-                <h3 class="mt-9 font-serif text-3xl text-indigo">{spot.name}</h3>
+                <h3 class="mt-9 font-serif text-3xl text-indigo"><a class="hover:underline" href={nearbyUrl(spot)}>{spot.name}</a></h3>
                 <p class="mt-2 text-xs font-bold text-copper-dark">斉藤湯から {spot.time}</p>
                 <p class="mt-5 text-sm leading-7 text-ink/60">{spot.copy}</p>
               </div>
@@ -669,6 +678,8 @@ const breadcrumbSchema = {
             </article>
           ))}
         </div>
+
+        <a href="/nearby/" class="mt-6 inline-block font-bold text-indigo underline underline-offset-4">周辺スポットの詳しいガイドを見る →</a>
 
         <div class="mt-8 rounded-[1.8rem] bg-indigo p-7 text-white sm:p-10">
           <div class="grid gap-8 lg:grid-cols-[1fr_1.35fr] lg:items-center">

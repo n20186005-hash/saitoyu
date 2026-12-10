@@ -1,0 +1,47 @@
+---
+import NearbyLayout from '@/layouts/NearbyLayout.astro';
+import { attractions, nearbyUrl } from '@/data/nearby';
+
+export const prerender = true;
+
+const areas = [
+  { name: '日暮里', id: 'nippori', intro: '駅の東で生地や手芸用品を探し、西口へ渡って鉄道風景と高台の神社へ。' },
+  { name: '谷中', id: 'yanaka', intro: '谷中銀座から寺町の路地を抜け、彫刻家の住まいと上野桜木の木造建築を訪ねます。' },
+  { name: '根岸・入谷', id: 'negishi-iriya', intro: '鶯谷を起点に子規庵と書道博物館へ。入谷では富士塚や朝顔市ゆかりの寺社も巡れます。' },
+  { name: '上野', id: 'ueno', intro: '美術館・博物館は会期を先に選び、庭園や商店街を前後に組み合わせます。' },
+];
+const description = '日暮里の斉藤湯と一緒に巡る日暮里・谷中・根岸・入谷・上野の観光案内。各スポットの写真、アクセス、営業時間と地図を紹介。';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: attractions.map((spot, index) => ({
+    '@type': 'ListItem', position: index + 1, name: spot.name, url: new URL(nearbyUrl(spot), Astro.site).href,
+  })),
+};
+---
+<NearbyLayout title="日暮里・谷中の周辺観光｜斉藤湯と巡る根岸・上野" {description} image={null}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  <section class="container-shell py-14">
+    <h1 class="section-title">日暮里から歩く周辺スポット</h1>
+    <p class="mt-5 max-w-2xl leading-8 text-ink/75">斉藤湯の前後に立ち寄れる商店街、寺社、美術館を、出発駅や散歩の方向に合わせて選べます。</p>
+    <nav class="mt-6 flex flex-wrap gap-4 text-sm font-bold text-indigo" aria-label="エリア">
+      {areas.map(({name,id}) => <a href={`#${id}`} class="underline underline-offset-4">{name}</a>)}
+    </nav>
+  </section>
+  {areas.map(({name,id,intro}) => (
+    <section id={id} class="container-shell pb-14">
+      <h2 class="font-serif text-3xl text-indigo">{name}</h2>
+      <p class="mt-3 max-w-2xl leading-7 text-ink/75">{intro}</p>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {attractions.filter((spot) => spot.area === name).map((spot) => (
+          <li class="overflow-hidden rounded-3xl border border-indigo/10 bg-paper-light">
+            <a class="group block h-full" href={nearbyUrl(spot)}>
+              <img src={spot.image} alt={spot.imageAlt} width="640" height="360" loading="lazy" class="aspect-video w-full object-cover" />
+              <h3 class="p-5 font-serif text-xl text-indigo group-hover:underline">{spot.name}</h3>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</NearbyLayout>
