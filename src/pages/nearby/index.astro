@@ -7,10 +7,13 @@ export const prerender = true;
 const areas = [
   { name: '日暮里', id: 'nippori', intro: '駅の東で生地や手芸用品を探し、西口へ渡って鉄道風景と高台の神社へ。' },
   { name: '谷中', id: 'yanaka', intro: '谷中銀座から寺町の路地を抜け、彫刻家の住まいと上野桜木の木造建築を訪ねます。' },
+  { name: '千駄木・向丘', id: 'sendagi', intro: '須藤公園から団子坂へ。森鷗外の旧居跡の記念館と向丘の寺町を巡ります。' },
+  { name: '根津', id: 'nezu', intro: '神社の門前と木造教会の路地を歩き、坂を上って弥生の美術館へ。' },
+  { name: '本郷・湯島', id: 'hongo', intro: '東大の赤門から菊坂の文学散歩へ。湯島や御茶ノ水へ足を延ばせます。' },
   { name: '根岸・入谷', id: 'negishi-iriya', intro: '鶯谷を起点に子規庵と書道博物館へ。入谷では富士塚や朝顔市ゆかりの寺社も巡れます。' },
   { name: '上野', id: 'ueno', intro: '美術館・博物館は会期を先に選び、庭園や商店街を前後に組み合わせます。' },
 ];
-const description = '日暮里の斉藤湯と一緒に巡る日暮里・谷中・根岸・入谷・上野の観光案内。各スポットの写真、アクセス、営業時間と地図を紹介。';
+const description = '日暮里の斉藤湯と一緒に巡る日暮里・谷中・千駄木・根津・本郷と上野周辺の観光案内。各スポットの写真、アクセス、営業時間と地図を紹介。';
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -19,7 +22,7 @@ const schema = {
   })),
 };
 ---
-<NearbyLayout title="日暮里・谷中の周辺観光｜斉藤湯と巡る根岸・上野" {description} image={null}>
+<NearbyLayout title="日暮里・谷中の周辺観光｜斉藤湯と巡る千駄木・根津・本郷" {description} image={null}>
   <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
   <section class="container-shell py-14">
     <h1 class="section-title">日暮里から歩く周辺スポット</h1>
@@ -27,6 +30,7 @@ const schema = {
     <nav class="mt-6 flex flex-wrap gap-4 text-sm font-bold text-indigo" aria-label="エリア">
       {areas.map(({name,id}) => <a href={`#${id}`} class="underline underline-offset-4">{name}</a>)}
     </nav>
+    <a class="mt-6 inline-block font-bold text-indigo underline underline-offset-4" href="/nearby/sendagi-nezu-hongo-walk/">千駄木から根津・本郷へ歩く半日コース →</a>
   </section>
   {areas.map(({name,id,intro}) => (
     <section id={id} class="container-shell pb-14">

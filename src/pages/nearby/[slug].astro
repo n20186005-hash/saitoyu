@@ -12,7 +12,9 @@ export const getStaticPaths = (() => attractions.map((spot) => ({
 const { spot } = Astro.props;
 const related = attractions.filter((other) => other.area === spot.area && other.slug !== spot.slug).slice(0, 3);
 const hours = [spot.hours, spot.closure].filter(Boolean).join('。');
-const description = `${spot.area}の${spot.name}を訪ねるガイド。${spot.visit.split('。')[0]}。所在地、交通と地図を紹介します。`;
+const tagline = 'tagline' in spot ? spot.tagline : undefined;
+const isOnWalk = ['千駄木・向丘', '根津', '本郷・湯島'].includes(spot.area);
+const description = `${spot.area}の${spot.name}を訪ねるガイド。${tagline || spot.visit.split('。')[0]}。所在地、交通と地図を紹介します。`;
 const url = new URL(nearbyUrl(spot), Astro.site).href;
 const schema = {
   '@context': 'https://schema.org',
@@ -54,6 +56,7 @@ const faq = [
         <a class="underline" href="/nearby/">周辺スポット</a> <span aria-hidden="true"> / </span> {spot.area}
       </nav>
       <h1 class="section-title">{spot.name}</h1>
+      {tagline && <p class="mt-4 text-lg leading-8 text-ink/80">{tagline}</p>}
       <p class="mt-4 text-sm leading-7 text-ink/75">{spot.access || spot.address}</p>
       <a href={spot.map} class="mt-2 inline-block font-bold text-indigo underline underline-offset-4">Google マップで場所を見る</a>
       <figure class="mt-7">
@@ -99,6 +102,7 @@ const faq = [
         <h2 class="font-serif text-2xl text-indigo">一緒に巡るスポット</h2>
         <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-indigo">
           {related.map((other) => <li><a class="underline" href={nearbyUrl(other)}>{other.name}</a></li>)}
+          {isOnWalk && <li><a class="underline" href="/nearby/sendagi-nezu-hongo-walk/">千駄木・根津・本郷の半日コース</a></li>}
           <li><a class="underline" href="/nearby/">周辺スポット一覧</a></li>
         </ul>
       </section>

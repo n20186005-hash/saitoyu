@@ -1,0 +1,60 @@
+---
+import NearbyLayout from '@/layouts/NearbyLayout.astro';
+import { nearbyUrl } from '@/data/nearby';
+
+export const prerender = true;
+
+const stages = [
+  {
+    name: '千駄木駅から団子坂へ',
+    note: '先に駅近くの須藤公園へ入り、池を回ってから団子坂を上ります。森鷗外記念館ではその日の企画展を見てから根津へ向かいます。',
+    stops: [
+      { slug: 'sudo-park', name: '須藤公園' },
+      { slug: 'dango-zaka', name: '団子坂' },
+      { slug: 'mori-ogai-museum', name: '森鷗外記念館' },
+    ],
+  },
+  {
+    name: '根津神社から弥生へ',
+    note: '不忍通り側へ戻って神社に参拝し、根津駅寄りの教会を外から見学。弥生の美術館に入る日は、根津から上り坂になる分と入館時刻を見込んでおきます。',
+    stops: [
+      { slug: 'nezu-shrine', name: '根津神社' },
+      { slug: 'nezu-church', name: '根津教会' },
+      { slug: 'yayoi-yumeji-museums', name: '弥生美術館・竹久夢二美術館' },
+    ],
+  },
+  {
+    name: '本郷通りから菊坂へ',
+    note: '本郷通りに出て赤門の外観を見たあと、菊坂へ下ります。旧伊勢屋質店は公開日に合わせ、次は春日駅か本郷三丁目駅へ。湯島まで足を延ばす日は本郷三丁目側へ戻ると組みやすくなります。',
+    stops: [
+      { slug: 'university-of-tokyo-akamon', name: '東京大学赤門' },
+      { slug: 'kiku-zaka', name: '菊坂' },
+      { slug: 'former-iseya-pawnshop', name: '旧伊勢屋質店' },
+    ],
+  },
+];
+const title = '千駄木・根津・本郷を歩く半日コース｜斉藤湯 周辺ガイド';
+const description = '千駄木駅から団子坂、森鷗外記念館、根津神社と弥生を通り、本郷の赤門と菊坂へ。坂道と施設の公開日を見ながら歩く半日コース。';
+---
+<NearbyLayout {title} {description} image="/images/nearby/nezu-shrine.webp" imageAlt="根津神社">
+  <article class="container-shell py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl">
+      <a class="text-sm text-indigo underline" href="/nearby/">周辺スポット</a>
+      <h1 class="section-title mt-5">千駄木・根津・本郷を歩く半日コース</h1>
+      <p class="mt-5 leading-8 text-ink/80">千駄木駅から出発し、寺町と根津の門前を歩いて本郷へ。館内を見る場所を一つか二つ選ぶと、坂道の途中で休憩する時間も取れます。</p>
+      <ol class="mt-8 grid gap-5">
+        {stages.map((stage, index) => (
+          <li class="rounded-3xl border border-indigo/10 bg-paper-light p-6 sm:p-8">
+            <h2 class="font-serif text-2xl text-indigo">{index + 1}. {stage.name}</h2>
+            <p class="mt-4 leading-8 text-ink/80">{stage.note}</p>
+            <ul class="mt-4 flex flex-wrap gap-4 text-sm font-bold text-indigo">
+              {stage.stops.map((stop) => <li><a class="underline underline-offset-4" href={nearbyUrl(stop)}>{stop.name}</a></li>)}
+            </ul>
+          </li>
+        ))}
+      </ol>
+      <p class="mt-8 leading-8 text-ink/80">斉藤湯へ戻るなら、本郷三丁目から都営大江戸線で上野御徒町へ。JR御徒町で山手線か京浜東北線に乗り換え、日暮里駅から東口へ出ます。</p>
+      <a class="mt-4 inline-block font-bold text-indigo underline" href="/#access">斉藤湯へのアクセス</a>
+    </div>
+  </article>
+</NearbyLayout>
