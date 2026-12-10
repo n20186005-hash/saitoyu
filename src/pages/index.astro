@@ -17,7 +17,7 @@ const services = [
   { icon: '🏪', title: '商超', copy: '駅近くにコンビニエンスストアやスーパーがあり、飲み物や着替えの補充に便利です。' },
   { icon: '🔌', title: '充電・給油', copy: '周辺には電気自動車の充電設備（商業施設や駐車場の併設など）やガソリンスタンドがあります。' },
   { icon: '🧳', title: 'コインロッカー', copy: '日暮里駅にコインロッカーがあり、手ぶらで湯めぐりを楽しめます。' },
-  { icon: '🧴', title: '備品', copy: 'タオルやシャンプー等の備品は銭湯で販売・レンタルがあり、手ぶらでも入浴できます。' },
+  { icon: '🧴', title: '備品', copy: 'シャンプーとボディソープは備え付け。タオルとバスタオルは有料で借りられます。' },
 ];
 
 const seasons = [
@@ -429,14 +429,14 @@ const breadcrumbSchema = {
                   <p class="mt-2 text-sm leading-6 text-ink/58">東京都の料金統制額改定にともない、2026年8月1日から600円（それ以前は550円）。</p>
                 </div>
                 <div class="bg-white/85 p-6 sm:p-8">
-                  <p class="text-xs font-bold tracking-[0.16em] text-copper">入浴料金・中人</p>
-                  <p class="mt-3 font-serif text-3xl text-indigo">200円</p>
-                  <p class="mt-2 text-sm leading-6 text-ink/58">中学生（中人）が対象。確定は現地掲示をご確認ください。</p>
+                  <p class="text-xs font-bold tracking-[0.16em] text-copper">入浴料金・中学生</p>
+                  <p class="mt-3 font-serif text-3xl text-indigo">300円</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/58">中学生が対象です。</p>
                 </div>
                 <div class="bg-white/85 p-6 sm:p-8">
-                  <p class="text-xs font-bold tracking-[0.16em] text-copper">入浴料金・小人</p>
-                  <p class="mt-3 font-serif text-3xl text-indigo">100円</p>
-                  <p class="mt-2 text-sm leading-6 text-ink/58">小学生（小人）が対象。未就学児は無料です。</p>
+                  <p class="text-xs font-bold tracking-[0.16em] text-copper">入浴料金・小学生</p>
+                  <p class="mt-3 font-serif text-3xl text-indigo">200円</p>
+                  <p class="mt-2 text-sm leading-6 text-ink/58">小学生が対象です。未就学児は無料です。</p>
                 </div>
               </div>
               <div class="border-t border-indigo/10 bg-paper p-6 sm:flex sm:items-center sm:justify-between sm:gap-6 sm:p-8">
@@ -878,13 +878,13 @@ const breadcrumbSchema = {
         <div class="mt-2 rounded-2xl border border-indigo/10 bg-paper-light p-6 sm:p-8">
           <p class="text-xs font-bold tracking-[0.16em] text-copper">OVERSEAS VISITORS / 海外からの方へ</p>
           <div class="mt-4 grid gap-6 sm:grid-cols-2">
-            <div>
+            <div lang="en">
               <p class="text-sm font-bold text-indigo">English</p>
-              <p class="mt-2 text-sm leading-7 text-ink/62">Saito-yu is a neighborhood public bath (sento) in Nippori, Tokyo, a 3-min walk from JR Nippori Stn. Adult admission ¥600 (cash, credit cards, transit IC &amp; QR payment accepted). Open 14:00–23:00, closed Fridays. Soft-water baths, high-carbonated spring, open-air rock bath, silky bath. Towels &amp; shampoo available, so you can come empty-handed. Please keep quiet and no photos in the bathing area.</p>
+              <p class="mt-2 text-sm leading-7 text-ink/62">Saito-yu is a neighborhood public bath (sento) in Nippori, Tokyo, a 3-min walk from JR Nippori Stn. Admission is ¥600 for adults, ¥300 for junior high students and ¥200 for elementary school students. Preschool children enter free. Cash, credit cards, transit IC cards and QR payments are accepted. Open 14:00–23:00, last admission 22:30, normally closed Fridays. Baths include soft-water tubs, a carbonated bath, an open-air rock bath and a silky bath. Shampoo and body wash are provided. Towels can be rented for a fee. Please keep quiet and no photos in the bathing area.</p>
             </div>
-            <div>
+            <div lang="zh-Hant">
               <p class="text-sm font-bold text-indigo">繁體中文</p>
-              <p class="mt-2 text-sm leading-7 text-ink/62">斉藤湯是東京日暮里的一間街區公眾浴場（錢湯），從 JR 日暮里站步行約 3 分鐘。大人入浴費 600 日圓（現金／信用卡／交通 IC／QR 皆可）。營業 14:00–23:00，週五公休。備有軟水、高濃度碳酸泉、露天岩風呂、絲綢浴池。現場可租借毛巾與洗髮用品，空手也能入浴。浴室內請保持安靜、勿拍照。</p>
+              <p class="mt-2 text-sm leading-7 text-ink/62">斉藤湯是東京日暮里的一間街區公共浴場（錢湯），從 JR 日暮里站步行約 3 分鐘。成人 600 日圓、國中生 300 日圓、國小學生 200 日圓，學齡前兒童免費。可用現金、信用卡、交通 IC 卡或 QR 支付。營業時間為 14:00–23:00，最後入場 22:30，通常週五公休。浴池包括軟水浴池、高濃度碳酸浴池、露天岩石浴池和微氣泡浴池。館內備有洗髮精和沐浴乳，毛巾可付費租借。浴室內請保持安靜、勿拍照。</p>
             </div>
           </div>
         </div>
