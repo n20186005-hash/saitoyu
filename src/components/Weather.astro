@@ -248,99 +248,101 @@ function dayLabel(iso: string): { dow: string; md: string } {
       const bf = beaufort(w.current.wind_speed_10m);
       const prob = Math.max(w.current.precipitation_probability ?? 0, w.daily.precipitation_probability_max[0] ?? 0);
       return (
-        <div class="mt-12 grid gap-6 lg:grid-cols-[1fr_1.5fr]">
-          <div class="card-surface flex flex-col p-8 sm:p-10">
-            <div class="flex items-center gap-5">
-              <span class="text-6xl" aria-hidden="true">{cur.icon}</span>
-              <div>
-                <p class="font-serif text-6xl leading-none text-indigo">{Math.round(w.current.temperature_2m)}<span class="text-2xl">°</span></p>
-                <p class="mt-2 text-sm font-bold text-copper-dark">{cur.label}</p>
+        <>
+          <div class="mt-12 grid gap-6 lg:grid-cols-[1fr_1.5fr]">
+            <div class="card-surface flex flex-col p-8 sm:p-10">
+              <div class="flex items-center gap-5">
+                <span class="text-6xl" aria-hidden="true">{cur.icon}</span>
+                <div>
+                  <p class="font-serif text-6xl leading-none text-indigo">{Math.round(w.current.temperature_2m)}<span class="text-2xl">°</span></p>
+                  <p class="mt-2 text-sm font-bold text-copper-dark">{cur.label}</p>
+                </div>
               </div>
+              <div class="mt-8 grid grid-cols-2 gap-4 text-sm">
+                <div class="rounded-xl bg-paper-light p-4">
+                  <p class="text-xs text-ink/50">体感温度</p>
+                  <p class="mt-1 font-bold text-indigo">{Math.round(w.current.apparent_temperature)}°</p>
+                </div>
+                <div class="rounded-xl bg-paper-light p-4">
+                  <p class="text-xs text-ink/50">湿度</p>
+                  <p class="mt-1 font-bold text-indigo">{w.current.relative_humidity_2m}%</p>
+                </div>
+                <div class="rounded-xl bg-paper-light p-4">
+                  <p class="text-xs text-ink/50">風速</p>
+                  <p class="mt-1 font-bold text-indigo">{Math.round(w.current.wind_speed_10m)} m/s<span class="ml-1 text-xs font-normal text-ink/45">（{bf}級）</span></p>
+                </div>
+                <div class="rounded-xl bg-paper-light p-4">
+                  <p class="text-xs text-ink/50">今日の降水確率</p>
+                  <p class="mt-1 font-bold text-indigo">{prob}%</p>
+                </div>
+              </div>
+              <p class="mt-6 rounded-xl bg-aqua/12 px-5 py-4 text-sm font-bold leading-7 text-indigo">{adv.headline}</p>
             </div>
-            <div class="mt-8 grid grid-cols-2 gap-4 text-sm">
-              <div class="rounded-xl bg-paper-light p-4">
-                <p class="text-xs text-ink/50">体感温度</p>
-                <p class="mt-1 font-bold text-indigo">{Math.round(w.current.apparent_temperature)}°</p>
-              </div>
-              <div class="rounded-xl bg-paper-light p-4">
-                <p class="text-xs text-ink/50">湿度</p>
-                <p class="mt-1 font-bold text-indigo">{w.current.relative_humidity_2m}%</p>
-              </div>
-              <div class="rounded-xl bg-paper-light p-4">
-                <p class="text-xs text-ink/50">風速</p>
-                <p class="mt-1 font-bold text-indigo">{Math.round(w.current.wind_speed_10m)} m/s<span class="ml-1 text-xs font-normal text-ink/45">（{bf}級）</span></p>
-              </div>
-              <div class="rounded-xl bg-paper-light p-4">
-                <p class="text-xs text-ink/50">今日の降水確率</p>
-                <p class="mt-1 font-bold text-indigo">{prob}%</p>
-              </div>
+
+            <div class="overflow-hidden rounded-[1.8rem] border border-indigo/10 bg-paper-light p-6 sm:p-8">
+              <p class="text-xs font-bold tracking-[0.12em] text-copper-dark">週間予報（日暮里・東日暮里周辺）</p>
+              <ul class="mt-5 divide-y divide-indigo/8">
+                {w.daily.time.map((iso, i) => {
+                  const ci = describe(w.daily.weather_code[i]);
+                  const l = dayLabel(iso);
+                  const isToday = i === 0;
+                  return (
+                    <li class="flex items-center gap-4 py-3">
+                      <div class="w-16 shrink-0">
+                        <p class={`font-bold ${isToday ? 'text-indigo' : 'text-ink/60'}`}>{isToday ? '今日' : l.dow}</p>
+                        <p class="text-xs text-ink/45">{l.md}</p>
+                      </div>
+                      <span class="text-2xl" aria-hidden="true">{ci.icon}</span>
+                      <span class="w-20 text-sm text-ink/70">{ci.label}</span>
+                      <span class="ml-auto text-sm text-aqua">{w.daily.precipitation_probability_max[i]}%</span>
+                      <span class="w-24 text-right text-sm font-bold text-indigo">
+                        {Math.round(w.daily.temperature_2m_max[i])}° / {Math.round(w.daily.temperature_2m_min[i])}°
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
-            <p class="mt-6 rounded-xl bg-aqua/12 px-5 py-4 text-sm font-bold leading-7 text-indigo">{adv.headline}</p>
           </div>
 
-          <div class="overflow-hidden rounded-[1.8rem] border border-indigo/10 bg-paper-light p-6 sm:p-8">
-            <p class="text-xs font-bold tracking-[0.12em] text-copper-dark">週間予報（日暮里・東日暮里周辺）</p>
-            <ul class="mt-5 divide-y divide-indigo/8">
-              {w.daily.time.map((iso, i) => {
-                const ci = describe(w.daily.weather_code[i]);
-                const l = dayLabel(iso);
-                const isToday = i === 0;
-                return (
-                  <li class="flex items-center gap-4 py-3">
-                    <div class="w-16 shrink-0">
-                      <p class={`font-bold ${isToday ? 'text-indigo' : 'text-ink/60'}`}>{isToday ? '今日' : l.dow}</p>
-                      <p class="text-xs text-ink/45">{l.md}</p>
-                    </div>
-                    <span class="text-2xl" aria-hidden="true">{ci.icon}</span>
-                    <span class="w-20 text-sm text-ink/70">{ci.label}</span>
-                    <span class="ml-auto text-sm text-aqua">{w.daily.precipitation_probability_max[i]}%</span>
-                    <span class="w-24 text-right text-sm font-bold text-indigo">
-                      {Math.round(w.daily.temperature_2m_max[i])}° / {Math.round(w.daily.temperature_2m_min[i])}°
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        </div>
+          {adv.risks.length > 0 && (
+            <div class="mt-6 rounded-2xl border border-red-200 bg-red-50 p-5 sm:p-6">
+              <p class="flex items-center gap-2 text-sm font-bold text-red-700"><span aria-hidden="true">⚠️</span>注意・リスク</p>
+              <ul class="mt-3 space-y-2 text-sm leading-7 text-red-700/90">
+                {adv.risks.map((r) => <li>{r}</li>)}
+              </ul>
+            </div>
+          )}
 
-        {adv.risks.length > 0 && (
-          <div class="mt-6 rounded-2xl border border-red-200 bg-red-50 p-5 sm:p-6">
-            <p class="flex items-center gap-2 text-sm font-bold text-red-700"><span aria-hidden="true">⚠️</span>注意・リスク</p>
-            <ul class="mt-3 space-y-2 text-sm leading-7 text-red-700/90">
-              {adv.risks.map((r) => <li>{r}</li>)}
-            </ul>
-          </div>
-        )}
-
-        {showAdvice && (
-          <div class="mt-4 grid gap-4 md:grid-cols-3">
-            {adv.outfit.length > 0 && (
-              <div class="rounded-2xl border border-indigo/10 bg-white p-5">
-                <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">👕</span>服装・身支度</p>
-                <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
-                  {adv.outfit.map((t) => <li>{t}</li>)}
-                </ul>
-              </div>
-            )}
-            {adv.activity.length > 0 && (
-              <div class="rounded-2xl border border-indigo/10 bg-white p-5">
-                <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">🗺️</span>過ごし方</p>
-                <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
-                  {adv.activity.map((t) => <li>{t}</li>)}
-                </ul>
-              </div>
-            )}
-            {adv.items.length > 0 && (
-              <div class="rounded-2xl border border-indigo/10 bg-white p-5">
-                <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">🎒</span>持ち物</p>
-                <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
-                  {adv.items.map((t) => <li>{t}</li>)}
-                </ul>
-              </div>
-            )}
-          </div>
-        )}
+          {showAdvice && (
+            <div class="mt-4 grid gap-4 md:grid-cols-3">
+              {adv.outfit.length > 0 && (
+                <div class="rounded-2xl border border-indigo/10 bg-white p-5">
+                  <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">👕</span>服装・身支度</p>
+                  <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
+                    {adv.outfit.map((t) => <li>{t}</li>)}
+                  </ul>
+                </div>
+              )}
+              {adv.activity.length > 0 && (
+                <div class="rounded-2xl border border-indigo/10 bg-white p-5">
+                  <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">🗺️</span>過ごし方</p>
+                  <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
+                    {adv.activity.map((t) => <li>{t}</li>)}
+                  </ul>
+                </div>
+              )}
+              {adv.items.length > 0 && (
+                <div class="rounded-2xl border border-indigo/10 bg-white p-5">
+                  <p class="flex items-center gap-2 text-sm font-bold text-indigo"><span aria-hidden="true">🎒</span>持ち物</p>
+                  <ul class="mt-3 space-y-2 text-sm leading-7 text-ink/65">
+                    {adv.items.map((t) => <li>{t}</li>)}
+                  </ul>
+                </div>
+              )}
+            </div>
+          )}
+        </>
       );
     })() : (
       <div class="card-surface mt-12 p-8 sm:p-10">

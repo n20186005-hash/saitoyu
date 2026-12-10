@@ -4,18 +4,20 @@ import '@/styles/global.css';
 interface Props {
   title?: string;
   description?: string;
-  image?: string;
+  image?: string | null;
+  imageAlt?: string;
 }
 
 const {
   title = '日暮里 斉藤湯｜料金・営業時間・アクセス・お風呂ガイド',
   description = '日暮里駅から徒歩約3分の銭湯「日暮里 斉藤湯」を紹介。入浴料金・営業時間・定休日・アクセス、高濃度炭酸泉や露天岩風呂、初めて利用する際の注意点をまとめた非公式ガイドです。',
   image = '/images/saito-yu-exterior.jpg',
+  imageAlt = '日暮里 斉藤湯の外観',
 } = Astro.props;
 
 const siteUrl = Astro.site ?? Astro.url.origin;
 const canonicalURL = new URL(Astro.url.pathname, siteUrl);
-const imageURL = new URL(image, siteUrl);
+const imageURL = image ? new URL(image, siteUrl) : undefined;
 const mapShareUrl = 'https://maps.app.goo.gl/KxQ1wmrYxiDXovTa8';
 const govtTourismUrl = 'https://www.gotokyo.org/';
 const schema = {
@@ -35,7 +37,7 @@ const schema = {
   ],
   description: '東京都荒川区東日暮里にある銭湯（公衆浴場）。軟水、高濃度炭酸泉、露天岩風呂、シルキーバスなどを備え、JR日暮里駅から徒歩約3分。',
   url: siteUrl.toString(),
-  image: imageURL.toString(),
+  image: imageURL?.toString(),
   telephone: '+81-3-3801-4022',
   priceRange: '¥',
   isAccessibleForFree: false,
@@ -91,10 +93,10 @@ const schema = {
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
-    <meta property="og:image" content={imageURL} />
-    <meta property="og:image:alt" content="日暮里 斉藤湯の外観" />
+    {imageURL && <meta property="og:image" content={imageURL} />}
+    {imageURL && <meta property="og:image:alt" content={imageAlt} />}
     <meta name="twitter:card" content="summary_large_image" />
-    <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+    {Astro.url.pathname === '/' && <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>}
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>

@@ -1,0 +1,201 @@
+---
+import type { GetStaticPaths } from 'astro';
+import NearbyLayout from '@/layouts/NearbyLayout.astro';
+import { attractions, nearbyUrl } from '@/data/nearby';
+import { nearbyStays } from '@/data/nearby-stays';
+
+export const prerender = true;
+export const getStaticPaths = (() => attractions.map((spot) => ({
+  params: { slug: spot.slug },
+  props: { spot },
+}))) satisfies GetStaticPaths;
+
+const { spot } = Astro.props;
+const related = attractions.filter((other) => other.area === spot.area && other.slug !== spot.slug).slice(0, 3);
+const hours = [spot.hours, spot.closure].filter(Boolean).join('。');
+const stay = nearbyStays[spot.area as keyof typeof nearbyStays];
+const isTemple = /寺院|神社/.test(spot.kind);
+const hoursText = spot.hours || (isTemple
+  ? '参拝は日中に。法要や行事による境内の動線は入口の掲示をご覧ください。'
+  : '屋外の見学は日中が歩きやすい時間帯です。');
+const feeText = spot.fee || (isTemple ? '特別拝観・授与品・祈祷は社寺の個別案内をご覧ください。' : '入館や特別公開の料金は下の施設案内をご覧ください。');
+const isOnWalk = ['千駄木・向丘', '根津', '本郷・湯島'].includes(spot.area);
+const description = `${spot.area}の${spot.name}を訪ねるガイド。${spot.tagline}。所在地、交通と地図を紹介します。`;
+const url = new URL(nearbyUrl(spot), Astro.site).href;
+const managementLabel = /問い合わせ先|道路の案内|加盟店案内/.test(spot.operator)
+  ? '案内・問い合わせ'
+  : '運営・管理';
+const gallery = 'gallery' in spot ? spot.gallery : undefined;
+const official = spot.official || spot.source;
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'TouristAttraction', '@id': `${url}#place`, name: spot.name, url, description,
+      address: {
+        '@type': 'PostalAddress', streetAddress: spot.address,
+        addressRegion: '東京都', addressCountry: 'JP',
+      },
+      hasMap: spot.map,
+      image: [spot.image, ...(gallery?.map((photo) => photo.image) ?? [])].map(
+        (path) => new URL(path, Astro.site).href,
+      ),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '日暮里 斉藤湯', item: Astro.site!.href },
+        { '@type': 'ListItem', position: 2, name: '周辺スポット', item: new URL('/nearby/', Astro.site).href },
+        { '@type': 'ListItem', position: 3, name: spot.name, item: url },
+      ],
+    },
+  ],
+};
+const facts = [
+  ['名称', spot.name],
+  ['種別', spot.kind],
+  ['地域', spot.area],
+  ['住所', spot.address],
+  [managementLabel, spot.operator],
+  ['交通', spot.access],
+  ['公開時間・休業日', hours],
+  ['料金', spot.fee],
+  ['所要時間の目安', spot.duration],
+].filter(([, value]) => value);
+const faq = [
+  { question: '最寄りの駅と行き方は？', answer: spot.access || `${spot.address}にあります。地図で出発点からの経路を選べます。` },
+  { question: '開館時間や休みは？', answer: [hoursText, spot.closure].filter(Boolean).join(' ') },
+  { question: '料金はいくらですか？', answer: feeText },
+  { question: '初めてならどこから見始めますか？', answer: `最初の目安は「${spot.route[0]}」です。${spot.features}` },
+  { question: '写真はどの位置から撮れますか？', answer: spot.photoTip },
+  { question: '滞在時間はどれくらい取ればよいですか？', answer: `目安は${spot.duration}です。移動時間は別に見込んでください。` },
+  { question: spot.visitorQuestion, answer: spot.visitorNotice },
+  { question: '近くで合わせて訪ねられる場所は？', answer: related.map((other) => other.name).join('、') + 'も同じエリアで巡れます。' },
+];
+---
+<NearbyLayout title={`${spot.name}｜見どころ・アクセス｜斉藤湯 周辺ガイド`} {description} image={spot.image} imageAlt={spot.imageAlt}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  <article class="container-shell py-10 sm:py-14">
+    <div class="mx-auto max-w-4xl">
+      <nav class="mb-6 text-sm text-ink/75" aria-label="パンくずリスト">
+        <a class="underline" href="/nearby/">周辺スポット</a> <span aria-hidden="true"> / </span> {spot.area}
+      </nav>
+      <h1 class="section-title">{spot.name}</h1>
+      <p class="mt-4 text-lg leading-8 text-ink/80">{spot.tagline}</p>
+      <p class="mt-4 text-sm leading-7 text-ink/75">{spot.address}</p>
+      <p class="mt-1 text-sm leading-7 text-ink/75">{hoursText}</p>
+      <a href={spot.map} class="mt-2 inline-block font-bold text-indigo underline underline-offset-4">Google マップで{spot.name}を見る</a>
+      <a href={spot.map} class="ml-4 inline-block text-sm text-indigo underline underline-offset-4">評価・口コミ（Google マップ）</a>
+      <figure class="mt-7">
+        <img src={spot.image} alt={spot.imageAlt} width="1000" height="560" fetchpriority="high" class="max-h-72 w-full rounded-3xl sm:max-h-[32rem] bg-paper-light object-contain" />
+        <figcaption class="mt-2 text-sm text-ink/75"><a href={spot.source} class="underline">写真・施設情報の出典</a></figcaption>
+      </figure>
+      <section class="mt-8" aria-labelledby="explore">
+        <h2 id="explore" class="font-serif text-2xl text-indigo">{spot.name}を歩く</h2>
+        <p class="mt-3 leading-8 text-ink/80">{spot.visit}</p>
+        <h3 class="mt-5 font-bold text-indigo">訪ねるときのヒント</h3>
+        <p class="mt-2 leading-8 text-ink/80">所要時間の目安は{spot.duration}。出発駅と見学の順番は下の交通・徒歩ルートから選べます。</p>
+        <h3 class="mt-5 font-bold text-indigo">景観・展示の見どころ</h3>
+        <p class="mt-2 leading-8 text-ink/80">{spot.features}</p>
+      </section>
+      <section class="mt-8 rounded-3xl border border-indigo/10 bg-paper-light p-6 sm:p-8" aria-labelledby="about">
+        <h2 id="about" class="font-serif text-2xl text-indigo">{spot.name}について</h2>
+        <p class="mt-3 text-sm font-bold leading-7 text-indigo">{managementLabel}　{spot.operator}</p>
+        <a href={official} class="mt-3 inline-block text-sm text-indigo underline">施設・地域の案内</a>
+      </section>
+      <section class="mt-10" aria-labelledby="facts">
+        <h2 id="facts" class="font-serif text-2xl text-indigo">基本情報</h2>
+        <dl class="mt-4 divide-y divide-indigo/10 overflow-hidden rounded-2xl border border-indigo/10 bg-paper-light">
+          {facts.map(([label, value]) => (
+            <div class="grid gap-1 px-5 py-4 sm:grid-cols-[8rem_1fr] sm:gap-4">
+              <dt class="font-bold text-indigo">{label}</dt>
+              <dd class="leading-7 text-ink/80">{value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+      <section class="mt-10" aria-labelledby="hours">
+        <h2 id="hours" class="font-serif text-2xl text-indigo">公開時間・休業日</h2>
+        <p class="mt-3 leading-8 text-ink/80">{hoursText}</p>
+        {spot.closure && <p class="mt-2 leading-8 text-ink/80">{spot.closure}</p>}
+        <a href={official} class="mt-2 inline-block text-sm text-indigo underline">営業・拝観案内</a>
+      </section>
+      <section class="mt-10" aria-labelledby="fees">
+        <h2 id="fees" class="font-serif text-2xl text-indigo">入場料・費用</h2>
+        <p class="mt-3 leading-8 text-ink/80">{feeText}</p>
+        {!spot.fee && <a href={official} class="mt-2 inline-block text-sm text-indigo underline">施設・観光案内</a>}
+      </section>
+      <section class="mt-10" aria-labelledby="transport">
+        <h2 id="transport" class="font-serif text-2xl text-indigo">交通手段</h2>
+        <p class="mt-3 leading-8 text-ink/80">{spot.access}</p>
+        <a class="mt-2 inline-block text-sm text-indigo underline" href={spot.directions}>日暮里駅から{spot.name}への徒歩経路</a>
+      </section>
+      <section class="mt-10" aria-labelledby="highlights">
+        <h2 id="highlights" class="font-serif text-2xl text-indigo">歴史・文化と体験</h2>
+        <h3 class="mt-4 font-bold text-indigo">場所の成り立ち</h3>
+        <p class="mt-2 leading-8 text-ink/80">{spot.history}</p>
+        <h3 class="mt-5 font-bold text-indigo">現地で体験できること</h3>
+        <p class="mt-2 leading-8 text-ink/80">{spot.experience}</p>
+      </section>
+      <section class="mt-10" aria-labelledby="walking-route">
+        <h2 id="walking-route" class="font-serif text-2xl text-indigo">歩く順番</h2>
+        <ol class="mt-4 list-decimal space-y-2 pl-6 leading-8 text-ink/80">
+          {spot.route.map((step) => <li>{step}</li>)}
+        </ol>
+      </section>
+      <section class="mt-10" aria-labelledby="visitor-notes">
+        <h2 id="visitor-notes" class="font-serif text-2xl text-indigo">見学するときの注意</h2>
+        <p class="mt-3 leading-8 text-ink/80">{spot.visitorNotice}</p>
+      </section>
+      <section class="mt-10" aria-labelledby="photo-spots">
+        <h2 id="photo-spots" class="font-serif text-2xl text-indigo">写真を撮るなら</h2>
+        <p class="mt-4 leading-8 text-ink/80">{spot.photoTip}</p>
+        {gallery?.map((photo) => (
+          <figure class="mt-5">
+            <img src={photo.image} alt={photo.alt} width="760" height="570" loading="lazy" class="max-h-[28rem] w-full rounded-3xl bg-paper-light object-contain" />
+            <figcaption class="mt-2 text-sm text-ink/75"><a href={photo.source} class="underline">{photo.alt}の写真出典</a></figcaption>
+          </figure>
+        ))}
+      </section>
+      <section class="mt-10" aria-labelledby="stay">
+        <h2 id="stay" class="font-serif text-2xl text-indigo">滞在の拠点</h2>
+        <p class="mt-3 font-bold text-indigo">{stay.base}</p>
+        <p class="mt-2 leading-8 text-ink/80">{stay.advice}</p>
+      </section>
+      <section class="mt-10">
+        <h2 class="font-serif text-2xl text-indigo">評価・口コミ</h2>
+        <p class="mt-3 leading-7 text-ink/80">訪問者の評価、写真や最近の口コミは、<a href={spot.map} class="text-indigo underline">Google マップの{spot.name}</a>で読めます。</p>
+        {'mapReference' in spot && spot.mapReference && (
+          <a href={spot.mapReference} class="mt-2 inline-block text-sm text-indigo underline">観光案内掲載の地図を開く</a>
+        )}
+      </section>
+      <section class="mt-10" aria-labelledby="map">
+        <h2 id="map" class="font-serif text-2xl text-indigo">住所・地図</h2>
+        <p class="mt-3 leading-8 text-ink/80">{spot.address}</p>
+        <div class="mt-3 flex flex-wrap gap-x-6 gap-y-3 text-sm font-bold text-indigo">
+          <a href={spot.map} class="underline">Google マップで{spot.name}を開く</a>
+          <a href={spot.directions} class="underline">日暮里駅からの徒歩経路</a>
+        </div>
+      </section>
+      <section class="mt-10">
+        <h2 class="font-serif text-2xl text-indigo">よくある質問</h2>
+        <div class="mt-4 grid gap-2">
+          {faq.map(({question,answer}) => (
+            <details class="rounded-xl border border-indigo/10 bg-paper-light px-5 py-3">
+              <summary class="cursor-pointer font-bold text-indigo">{question}</summary>
+              <p class="mt-2 leading-7 text-ink/80">{answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <section class="mt-10">
+        <h2 class="font-serif text-2xl text-indigo">一緒に巡るスポット</h2>
+        <ul class="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-indigo">
+          {related.map((other) => <li><a class="underline" href={nearbyUrl(other)}>{other.name}</a></li>)}
+          {isOnWalk && <li><a class="underline" href="/nearby/sendagi-nezu-hongo-walk/">千駄木・根津・本郷の半日コース</a></li>}
+          <li><a class="underline" href="/nearby/">周辺スポット一覧</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+</NearbyLayout>

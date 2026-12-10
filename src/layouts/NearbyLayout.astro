@@ -1,0 +1,32 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  image: string | null;
+  imageAlt?: string;
+}
+---
+<BaseLayout {...Astro.props}>
+  <header class="bg-indigo-deep py-5 text-white">
+    <nav class="container-shell flex flex-wrap items-center justify-between gap-4" aria-label="メインナビゲーション">
+      <a href="/" class="font-serif text-xl tracking-[0.1em]">日暮里 斉藤湯</a>
+      <a href="/nearby/" class="text-sm font-bold hover:underline">周辺スポット</a>
+    </nav>
+  </header>
+  <main id="main" class="bg-paper"><slot /></main>
+  <footer class="bg-indigo-deep py-10 text-white">
+    <div class="container-shell flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <a href="/" class="font-serif text-xl tracking-[0.1em]">日暮里 斉藤湯</a>
+        <p class="mt-2 text-xs text-white/75">第三者による独立観光情報ガイド</p>
+      </div>
+      <nav class="flex gap-5 text-sm text-white/80" aria-label="フッターナビ">
+        <a class="hover:underline" href="/nearby/">周辺スポット</a>
+        <a class="hover:underline" href="/#guide">入浴案内</a>
+        <a class="hover:underline" href="/#access">斉藤湯へのアクセス</a>
+      </nav>
+    </div>
+  </footer>
+</BaseLayout>
