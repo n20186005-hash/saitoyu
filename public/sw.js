@@ -22,6 +22,14 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  // Never substitute the cached homepage for the walking map.
+  if ([
+    '/nearby/sendagi-nezu-hongo-map',
+    '/nearby/sendagi-nezu-hongo-map/',
+    '/nearby/sendagi-nezu-hongo-map.html',
+    '/nearby/sendagi-nezu-hongo-map/index.html',
+  ].includes(url.pathname)) return;
+
   // Navigations: try network, fall back to cache when offline.
   if (req.mode === 'navigate') {
     event.respondWith(

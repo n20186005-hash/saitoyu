@@ -15,8 +15,9 @@ const {
   imageAlt = '日暮里 斉藤湯の外観',
 } = Astro.props;
 
+const isWalkMap = Astro.url.pathname.replace(/\/$/, '') === '/nearby/sendagi-nezu-hongo-map';
 const siteUrl = Astro.site ?? Astro.url.origin;
-const canonicalURL = new URL(Astro.url.pathname, siteUrl);
+const canonicalURL = new URL(isWalkMap ? '/nearby/sendagi-nezu-hongo-map/' : Astro.url.pathname, siteUrl);
 const imageURL = image ? new URL(image, siteUrl) : undefined;
 const mapShareUrl = 'https://maps.app.goo.gl/KxQ1wmrYxiDXovTa8';
 const govtTourismUrl = 'https://www.gotokyo.org/';
@@ -102,14 +103,17 @@ const schema = {
     <meta name="twitter:card" content="summary_large_image" />
     {Astro.url.pathname === '/' && <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>}
 
+    {isWalkMap && <link rel="alternate" hreflang="ja" href={canonicalURL} />}
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
+    {!isWalkMap && <Fragment>
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-HXM22WWPKP');
     </script>
+    </Fragment>}
     <script is:inline>
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {

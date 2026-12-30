@@ -31,6 +31,7 @@ const schema = {
       {areas.map(({name,id}) => <a href={`#${id}`} class="underline underline-offset-4">{name}</a>)}
     </nav>
     <a class="mt-6 inline-block font-bold text-indigo underline underline-offset-4" href="/nearby/sendagi-nezu-hongo-walk/">千駄木から根津・本郷へ歩く半日コース →</a>
+    <div><a class="mt-4 inline-block font-bold text-indigo underline underline-offset-4" href="/nearby/sendagi-nezu-hongo-map/">千駄木・根津・本郷の散歩地図から5つのコースを選ぶ →</a></div>
   </section>
   {areas.map(({name,id,intro}) => (
     <section id={id} class="container-shell pb-14">

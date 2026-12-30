@@ -1,0 +1,258 @@
+---
+import NearbyLayout from '@/layouts/NearbyLayout.astro';
+import { attractions, nearbyUrl } from '@/data/nearby';
+
+export const prerender = true;
+const title = '千駄木・根津・本郷の散歩地図｜駅から歩く5コースと所要時間';
+const description = '千駄木・根津・本郷の散歩地図で、文学、木陰、不忍池、親子の見学、向丘の寺町から今日の道を選びましょう。全15か所の徒歩時間、公開日、雨の日の短縮案を紹介します。';
+const image = '/images/sendagi-nezu-hongo-map.svg';
+const routes = [
+  {
+    "id": "A",
+    "title": "本郷の文学と暮らし",
+    "ends": "本郷三丁目駅 → 春日駅",
+    "time": "1時間40分〜2時間20分",
+    "intro": "啄木の一家はどんな通りに暮らしたのでしょう。街道沿いの間借り先から住宅地の階段まで、作家の住所を手がかりに歩く読書好き向けの道です。",
+    "tip": "階段を下りたら春日駅まで徒歩10〜15分。雨の日は坂上で折り返し、本郷三丁目駅へ。歴史館は2026年12月21日〜2027年3月1日に工事休館。期間中は屋外の二か所で約1時間を見込みます。",
+    "stops": [
+      {
+        "slug": "kinotoko-site",
+        "walk": "本郷通りを南へ4〜8分",
+        "stay": "午前・5〜10分",
+        "entry": "歩道から無料・予約不要",
+        "note": "石川啄木が住んだ理髪店の跡。家族の生活の場が、大通りにどれほど近かったかを確かめます。"
+      },
+      {
+        "slug": "bunkyo-history-museum",
+        "walk": "交差点へ戻り本郷四丁目へ10〜15分",
+        "stay": "10時以降・35〜50分",
+        "entry": "一般有料・個人は当日受付が基本",
+        "note": "古い町の地図で通りと谷筋を探します。次の坂で、紙の上の短い道がどれほど急かを比べてみてください。"
+      },
+      {
+        "slug": "tandon-zaka",
+        "walk": "住宅街を北へ5〜10分",
+        "stay": "昼前・5〜10分",
+        "entry": "通行無料・予約不要",
+        "note": "坪内逍遙ゆかりの坂。階段の脇に寄り、下の家の屋根が目線に近づくところで一度足を止めます。"
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "title": "千駄木から谷中の木陰へ",
+    "ends": "千駄木駅 → 日暮里駅",
+    "time": "2時間15分〜3時間",
+    "intro": "庭の木、町角の木、並木。葉の重なりで地面に届く光が変わります。身近な緑をゆっくり観察したい人は水曜か土曜の公開日を軸に。",
+    "tip": "霊園から日暮里駅西口まで徒歩10〜15分。旧安田邸の夏冬の休館や貸切日は、千駄木駅から公園へ直接歩けば約10〜15分。桜の時期は墓参の方に道を譲り、墓石の撮影は控えます。",
+    "stops": [
+      {
+        "slug": "former-yasuda-residence",
+        "walk": "千駄木五丁目の高台へ10〜15分",
+        "stay": "10時半ごろ・40〜55分",
+        "entry": "維持修復協力金あり・一般公開日を確認",
+        "note": "座敷から庭を眺め、軒下と木の下の陰を見比べます。園路に出られる日は限られるので、室内からの観察を中心に。"
+      },
+      {
+        "slug": "okakura-tenshin-park",
+        "walk": "坂を下り不忍通りを渡って15〜25分",
+        "stay": "昼前・10〜15分",
+        "entry": "無料・予約不要",
+        "note": "六角堂を目印にひと休み。塀に囲まれた庭と、路地に面した公園で、風が抜ける方向を比べます。"
+      },
+      {
+        "slug": "yanaka-cemetery",
+        "walk": "谷中の寺町を東へ12〜20分",
+        "stay": "昼過ぎ・20〜30分",
+        "entry": "園路の散策無料・予約不要",
+        "note": "さくら通りでは花の季節を過ぎても、枝先が道の上でつくる緑のトンネルを楽しめます。"
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "title": "根津の谷から不忍池へ",
+    "ends": "東大前駅 → 京成上野駅",
+    "time": "2時間半〜3時間半",
+    "intro": "海から離れたこの界隈では、不忍池が水辺の目印。台地を下り、画家の庭から池の南岸へ抜ける、風景を描きたい人向けの道です。",
+    "tip": "本館から京成上野駅へ徒歩5〜10分。二館を巡るなら大観の公開がある木〜日曜を候補に、展示替えを確認。休館なら西岸から南岸へ歩き、水面に映る建物を探します。",
+    "stops": [
+      {
+        "slug": "shin-zaka-nezu",
+        "walk": "本郷通りから坂上へ5〜10分",
+        "stay": "朝・10〜15分",
+        "entry": "通行無料・予約不要",
+        "note": "根津側へ下ります。坂の下で振り返ると、これから歩く谷底と台地の高さの差がよく分かります。"
+      },
+      {
+        "slug": "yokoyama-taikan-memorial",
+        "walk": "根津駅を経て不忍通りを池之端へ25〜35分",
+        "stay": "10時以降・35〜50分",
+        "entry": "大人有料・当日の受付時間を確認",
+        "note": "池の西側にある日本画家の住まい。室内から庭を額縁のように切り取る窓を探し、外に出たら視野を広げて池へ。"
+      },
+      {
+        "slug": "shitamachi-museum",
+        "walk": "不忍池の南岸沿いに10〜15分",
+        "stay": "昼過ぎ・35〜50分",
+        "entry": "一般有料・通常見学は当日券",
+        "note": "夏は蓮の葉越しに対岸を見たら、池のそばの本館へ。再現された店先で、道と家の境目を観察します。"
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "title": "親子で水と紙のしくみ探し",
+    "ends": "水道橋駅 → 御茶ノ水駅",
+    "time": "2時間半〜3時間半",
+    "intro": "「水はどうやって坂を上るの？」を出発点に、屋内展示、屋外休憩、紙の色探しを交互に。小学生と一緒に、歩く時間を細かく分けられます。",
+    "tip": "会館から御茶ノ水駅へ徒歩7〜12分。講習を受けるなら先に対象年齢・空席・申込方法を確認し、講習時間を別に確保。疲れたら公苑で切り上げて水道橋駅へ戻れます。",
+    "stops": [
+      {
+        "slug": "tokyo-waterworks-museum",
+        "walk": "本郷二丁目へ上って10〜15分",
+        "stay": "9時半以降・45〜60分",
+        "entry": "入館無料・個人の通常見学は予約不要",
+        "note": "江戸の木の水道管を探します。木を何本もつないで水を漏らさないために、どんな形にしたか親子で予想してみましょう。"
+      },
+      {
+        "slug": "hongo-waterworks-garden",
+        "walk": "隣接する公苑の入口へ3〜8分",
+        "stay": "午前・20〜30分",
+        "entry": "無料・予約不要",
+        "note": "給水施設の上にある庭へ。林と花壇をつなぐ園路でひと息。入口に段差があるのでベビーカーは入口表示を確認します。"
+      },
+      {
+        "slug": "origami-kaikan",
+        "walk": "湯島一丁目へ東に15〜25分",
+        "stay": "昼過ぎ・25〜40分",
+        "entry": "入館無料・講習は別途申込のものあり",
+        "note": "同じ色でも紙の厚みで光の通り方が変わります。ギャラリーの展示替え中は店頭で和紙の柄を探しましょう。"
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "title": "駒込の里の記憶と向丘の寺町",
+    "ends": "本駒込駅 → 東大前駅",
+    "time": "1時間〜1時間半",
+    "intro": "土のついた野菜を江戸へ運ぶ農家の休み場から市が生まれた駒込。今は住宅街です。畑の代わりに、門前に残る季節の木や花から土地の昔をたどります。",
+    "tip": "旧居跡から東大前駅まで徒歩10〜15分。門前と公道だけで歩けるので予約は不要です。法要中は立ち止まらず、境内の特別公開や花の見頃を前提にしない短い散歩に。",
+    "stops": [
+      {
+        "slug": "kogenji-temple",
+        "walk": "向丘の門前へ3〜7分",
+        "stay": "午前・10〜15分",
+        "entry": "門前無料・堂内の拝観は現地表示に従う",
+        "note": "駒込大観音の門前で、町並みから抜け出す堂の高さに注目。梅の時季には境内の古木も見どころです。"
+      },
+      {
+        "slug": "seirinji-temple",
+        "walk": "向丘二丁目の寺沿いに5〜10分",
+        "stay": "午前・5〜10分",
+        "entry": "門前無料・行事は別日程",
+        "note": "牡丹で知られる寺。門の外から、通りに沿って続く塀と緑がどこで途切れるかを見ながら進みます。"
+      },
+      {
+        "slug": "soseki-former-residence",
+        "walk": "寺町から住宅街へ8〜15分",
+        "stay": "昼前・5〜10分",
+        "entry": "公道から無料・予約不要",
+        "note": "「猫の家」と呼ばれた漱石の旧居跡。建物の内部公開はなく、案内板を読んで作品の舞台を今の路地に重ねます。"
+      }
+    ]
+  }
+].map(route => ({
+  ...route,
+  stops: route.stops.map(stop => {
+    const spot = attractions.find(item => item.slug === stop.slug);
+    if (!spot) throw new Error('Unknown stop ' + stop.slug);
+    return { ...stop, spot };
+  }),
+}));
+const faq = [
+  ['1時間だけなら、どこを歩けますか？','本駒込駅からEの門前二か所を歩きます。残りが30分を切ったら猫の家へ進まず、本駒込駅に戻ると乗車時間を調整できます。'],
+  ['根津駅から不忍池へ坂を上らずに行けますか？','Cの新坂を省き、根津駅から不忍通りを池之端へ南下します。横山大観記念館で入館しない日は、そのまま池の西側から南岸へ進めます。'],
+  ['雨の日に子どもと回るなら？','Dの水道歴史館を中心にします。雨脚が強ければ公苑を省き、おりがみ会館までの移動も見送って、館内で木樋と今の水道管を比べましょう。'],
+  ['散歩の後に斉藤湯へ寄りやすいのは？','Bの終点は日暮里駅西口です。駅の東側へ回ってから銭湯へ。谷中側から線路を渡る時間を取り、入浴前に営業日と受付時間を確認してください。'],
+];
+const schema = {
+  '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: 'ja',
+  mainEntity: faq.map(([name, text]) => ({ '@type': 'Question', name, acceptedAnswer: { '@type': 'Answer', text } })),
+};
+const tour = 'https://www.viator.com/tours/Tokyo/Kamakura-must-see-tour/d334-59380P25?pid=P00339361&mcid=42383&medium=link&campaign=saitoyu-com';
+---
+<NearbyLayout {title} {description} {image} imageAlt="千駄木・根津・本郷の散歩地図。向丘から谷中、不忍池と御茶ノ水までの5コース">
+  <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+  <article class="container-shell py-12 leading-8">
+    <header class="grid items-center gap-8 lg:grid-cols-2">
+      <div>
+        <p class="font-bold text-copper-dark">東京・文京から台東へ　徒歩の旅</p>
+        <h1 class="section-title my-5">千駄木・根津・本郷の散歩地図<br />駅から歩く五つの道</h1>
+        <p>本郷の階段を下るか、根津の谷に沿って水辺へ出るか。同じ半日でも足の負担が違います。今日は一つだけ選んで、帰りの駅まで地図の同じ英字をたどりましょう。</p>
+        <nav aria-label="コースを選ぶ" class="my-6 grid gap-2">
+          {routes.map(r => <a href={'#route-' + r.id} class="block rounded-xl bg-paper-light p-4"><strong>{r.id}　{r.title}</strong><br /><small>{r.ends}　約{r.time}</small></a>)}
+        </nav>
+        <p class="text-sm leading-7">時間は少人数で歩く目安です。駅からの徒歩、見学、短い休憩、帰りの駅までを含み、食事や講習は別です。施設名から住所と地図、各案内先から最新の公開条件を確認できます。</p>
+      </div>
+      <figure class="mx-auto w-full max-w-md">
+        <a href={image}><img src={image} width="720" height="1100" alt="北西はE向丘、北東はB千駄木と谷中、中央から南東はC根津と不忍池、南西はA本郷、その南はD御茶ノ水。各線の1から3へ歩きます。" /></a>
+        <figcaption class="mt-3 text-sm">北が上の略図。距離と道の曲がり方は実際と異なります。<a href={image}>地図を拡大する</a></figcaption>
+      </figure>
+    </header>
+    <div class="mx-auto max-w-3xl">
+      {routes.map(r => (
+        <section id={'route-' + r.id} class="mt-14 border-t border-indigo/20 pt-8">
+          <h2>{r.id}　{r.title}</h2>
+          <p class="my-3 font-bold text-copper-dark">{r.ends}　約{r.time}</p>
+          <p>{r.intro}</p>
+          <ol class="my-5 grid gap-4">
+            {r.stops.map(({spot, walk, stay, entry, note}, i) => (
+              <li class="rounded-2xl bg-paper-light p-5">
+                <h3 class="text-lg font-bold">{r.id}{i+1}　<a href={nearbyUrl(spot)}>{spot.name}</a></h3>
+                <p class="my-2 text-sm leading-7 text-indigo-soft">{i === 0 ? '出発駅' : '前の地点'}から徒歩で{walk} ／ {stay}</p>
+                <p>{note}</p>
+                <p class="mt-2 text-sm leading-7">{entry}　<a href={spot.slug === 'yokoyama-taikan-memorial' ? 'https://taikan.tokyo/visit/' : spot.official || spot.source}>{spot.name}の最新案内</a></p>
+              </li>
+            ))}
+          </ol>
+          <p>{r.tip}</p>
+          {r.id === 'A' && <a href="https://www.city.bunkyo.lg.jp/b014/rekishikan/p007788.html">文京区の工事休館のお知らせ</a>}
+          {r.id === 'E' && <a href="https://www.city.bunkyo.lg.jp/b014/p003742.html">文京区で駒込土物店の由来を読む</a>}
+          {r.id === 'B' && (
+            <aside class="mt-6 rounded-2xl border border-indigo/30 p-4 sm:p-6">
+              <h3 class="font-bold">日暮里からガイドと町の暮らしに触れるなら</h3>
+              <p class="my-3">自分で歩くなら、岡倉天心記念公園と谷中霊園は無料です。谷中の町の文化を解説付きで楽しむ日は、別の有料ツアーも選べます。日暮里集合で約3時間半。谷中銀座、朝倉彫塑館、根津神社を巡り、軽食や手人形の体験を楽しむ内容です。</p>
+              <p>上記の散歩コースとは行程が異なり、各施設の単独入場券ではありません。斉藤湯への入場や入浴料も含みません。集合時刻、対応言語、当日の行程と料金を予約前に確認してください。</p>
+              <p class="my-3 text-sm leading-6">広告　下のボタンから予約すると当サイトが紹介料を受け取る場合があります。ボタンを押すと、紹介元を識別する情報がViatorに送信されます。移動先ではViatorが予約情報などを取り扱います。予約条件と<a href="https://www.viator.com/support/privacyPolicy">Viatorのプライバシーポリシー</a>をご確認ください。</p>
+              <a class="tour" href={tour} rel="sponsored nofollow noopener">Viatorで谷中・千駄木・根津の有料ツアーを見る</a>
+            </aside>
+          )}
+        </section>
+      ))}
+      <section class="mt-14">
+        <h2>出発前の小さな準備</h2>
+        <p class="mt-4">春の谷中は人が増える前の朝に。真夏は屋外を短くし、Dの展示を長めに。個人の通常見学と催しでは受付が違います。日程が決まったら公開日を調べ、当日の朝にも臨時休館と最終入館を確認しましょう。</p>
+        <p class="mt-4">地下鉄やJRには交通系ICカードが便利です。小さな施設の協力金用に現金も用意し、クレジットカードの可否は窓口で確認を。通信が途切れても戻れるよう、駅名と地図を端末に保存しておきます。</p>
+        <p class="mt-4">海外からは旅券と渡航条件に応じた査証を確認し、旅程と保険の連絡先を別にも保管します。日本の電源は100V、Aタイプが一般的です。通常チップは不要。寺では肌の露出を控え、法要や住宅の撮影は避けましょう。緊急時は警察110、救急・消防119です。</p>
+      </section>
+      <section class="mt-14">
+        <h2>散歩のよくある質問</h2>
+        {faq.map(([q,a]) => <div class="mt-5"><h3 class="font-bold">{q}</h3><p>{a}</p></div>)}
+      </section>
+      <nav class="mt-10 grid gap-3" aria-label="散歩の続き">
+        <a href="/#guide">斉藤湯の入浴案内へ</a>
+        <a href="/nearby/sendagi-nezu-hongo-walk/">根津神社や赤門を巡る半日コースへ</a>
+        <a href="/nearby/">周辺スポットの一覧へ</a>
+      </nav>
+    </div>
+  </article>
+</NearbyLayout>
+<style>
+  article { overflow-wrap: anywhere; }
+  h2 { font: bold clamp(1.4rem, 4vw, 2rem)/1.55 var(--font-serif); color: var(--color-indigo); }
+  a { text-decoration: underline; text-underline-offset: .23em; }
+  a:focus-visible { outline: 3px solid #8f412b; outline-offset: 4px; }
+  .tour { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 64px; padding: .8rem 1rem; background: #142b4a; color: white; text-align: center; font-weight: bold; border-radius: .8rem; }
+  .tour:hover { background: #8f412b; }
+</style>
